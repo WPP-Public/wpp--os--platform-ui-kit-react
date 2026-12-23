@@ -1,0 +1,3 @@
+export { WppInputRichText } from './WppInputRichText.js';
+export type { TiptapEditorInstance, TiptapRange, TiptapChangeEventDetail, TiptapSelectionChangeEventDetail, TiptapUploadRequestEventDetail, TiptapUploadCallbackItem, TiptapRichtextValue, TiptapUploadTypes, TiptapFormats, TiptapSources, TiptapRichtextLocales, InputRichTextValue, DebugLevels, Formats, Sources, InputRichTextLocales, InputRichTextUploadTypes, InputRichTextUploadCallbackItem, WppInputRichTextCustomEvent } from './types.js';
+export { tiptapUploadTypes, TIPTAP_UPLOAD_REQUEST_EVENT, tiptapFormats, tiptapSources, debugLevels, formats, sources, inputRichTextUploadTypes, INPUT_RICH_TEXT_UPLOAD_REQUEST_EVENT } from './consts.js';

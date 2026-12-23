@@ -1,0 +1,122 @@
+/* stylelint-disable scss/no-global-function-names -- this file must
+   keep compiling in apps that @import it with any Sass implementation (no `@use`, so the global built-ins). */
+
+// The text styles of the theme (Figma "[DS] Foundations" → Typography), named {role}-{size}-{weight}. Each property of
+// a style reads its theme token: --wpp-font-size-sm, --wpp-line-height-sm, --wpp-font-weight-body-base,
+// --wpp-letter-spacing-sm, --wpp-font-family-body … `body-2xs-base` is uppercase (no token).
+$typographyStyles: (
+  'display-5xl-base',
+  'display-4xl-base',
+  'heading-3xl-base',
+  'heading-2xl-base',
+  'heading-xl-base',
+  'body-lg-base',
+  'body-lg-accent',
+  'body-lg-strong',
+  'body-md-base',
+  'body-md-accent',
+  'body-md-strong',
+  'body-sm-base',
+  'body-sm-accent',
+  'body-sm-strong',
+  'body-xs-base',
+  'body-xs-accent',
+  'body-xs-strong',
+  'body-2xs-base'
+);
+
+// [role, size, weight] of a style, e.g. 'body-sm-accent' → ('body', 'sm', 'accent').
+@function typographyStyleParts($style) {
+  @if not index($typographyStyles, $style) {
+    @error 'Unknown typography style `#{$style}`. Use one of: #{$typographyStyles}.';
+  }
+
+  $first: str-index($style, '-');
+  $rest: str-slice($style, $first + 1);
+  $second: str-index($rest, '-');
+
+  @return (str-slice($style, 1, $first - 1), str-slice($rest, 1, $second - 1), str-slice($rest, $second + 1));
+}
+
+// The theme token of a style's property, or null when there is none (text-transform).
+@function typographyFoundationsToken($style, $property) {
+  $parts: typographyStyleParts($style);
+  $size: nth($parts, 2);
+
+  @if $property == 'font-weight' {
+    // body/2xs/base is set in the accent weight (Figma: Medium).
+    @if $size == '2xs' {
+      @return '--wpp-font-weight-body-accent';
+    }
+
+    @return '--wpp-font-weight-#{nth($parts, 1)}-#{nth($parts, 3)}';
+  }
+
+  @if $property == 'font-size' or $property == 'line-height' or $property == 'letter-spacing' {
+    @return '--wpp-#{$property}-#{$size}';
+  }
+
+  // Each role has its own family (`fontFamily.<role>`, pointing to the primary or the secondary font).
+  @if $property == 'font-family' {
+    @return '--wpp-font-family-#{nth($parts, 1)}';
+  }
+
+  @return null;
+}
+
+/// One property of a style, as a CSS value, e.g. `font-size: typographyToken('body-sm-base', 'font-size');` or, in a
+/// custom property, `--button-font-size: #{typographyToken('body-sm-strong', 'font-size')};`. A property with no token
+/// (`text-transform`) is `$value`: `typographyToken('body-2xs-base', 'text-transform', uppercase)`.
+@function typographyToken($style, $property, $value: null) {
+  $token: typographyFoundationsToken($style, $property);
+
+  @if $token {
+    @return unquote('var(#{$token})');
+  }
+
+  @return $value;
+}
+
+/// The font family of a style, for an element that would otherwise take the page's font: the role's family.
+/// `font-family: typographyFamilyOverGlobalFont('body-sm-strong');`
+@function typographyFamilyOverGlobalFont($style) {
+  @return typographyToken($style, 'font-family');
+}
+
+/// Applies a typography style, e.g. `@include typography('body-sm-base');`.
+/// It also sets the text colour (foreground/primary), unless `$color` is false.
+@mixin typography($style, $color: true) {
+  font-size: typographyToken($style, 'font-size');
+  line-height: typographyToken($style, 'line-height');
+
+  @if nth(typographyStyleParts($style), 2) == '2xs' {
+    text-transform: uppercase;
+  }
+
+  font-weight: typographyToken($style, 'font-weight');
+
+  @if $color {
+    color: var(--wpp-color-foreground-primary);
+  }
+
+  font-family: typographyToken($style, 'font-family');
+  letter-spacing: typographyToken($style, 'letter-spacing');
+}
+
+@mixin truncate {
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+// Multi-line counterpart of `truncate`: wraps the text and clamps it to `$lines` lines, ending with an ellipsis.
+@mixin lineClamp($lines) {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: $lines;
+  line-clamp: $lines;
+  overflow: hidden;
+  white-space: normal;
+  overflow-wrap: anywhere;
+  min-width: 0;
+}

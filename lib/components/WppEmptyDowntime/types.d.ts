@@ -1,0 +1,54 @@
+/**
+ * The public types of `wpp-empty-downtime` — its props, events and element: the component's API, and what devs
+ * and agents read first (`read-documentation-files` A). A change to a released name, type or default
+ * is recorded in `test/release/changes.ts` (`component-conventions` §3).
+ */
+import type { WppBaseProps } from '../../types/baseProps.js';
+import type { WppElement } from '../../types/element.js';
+import type { Components } from '../../types/namespaces.js';
+/** The props of `wpp-empty-downtime`, all optional — published as `JSX.WppEmptyDowntime`. */
+interface WppEmptyDowntimeOwnProps {
+    /**
+     * Defines the image height and changes its default size. If you use `height` only, the image width will not be affected.
+     */
+    height?: number;
+    /**
+     * Defines the image width and changes its default size. If you use `width` only, the image width and height will be the same.
+     */
+    width?: number;
+}
+/**
+ * The component's props: its own props (`JSX.WppEmptyDowntime`) plus every HTML attribute and DOM event
+ * handler (`WppBaseProps`; an own prop of the same name wins).
+ */
+export interface WppEmptyDowntimeProps extends WppEmptyDowntimeOwnProps, Omit<WppBaseProps<HTMLWppEmptyDowntimeElement>, keyof WppEmptyDowntimeOwnProps> {
+}
+/** The own props as the element exposes them (`Components.WppEmptyDowntime`). */
+interface WppEmptyDowntimeElementProps {
+    /**
+     * Defines the image height and changes its default size. If you use `height` only, the image width will not be affected.
+     */
+    height?: number;
+    /**
+     * Defines the image width and changes its default size. If you use `width` only, the image width and height will be the same.
+     */
+    width?: number;
+}
+declare module '../../types/namespaces.js' {
+    namespace JSX {
+        /** The props of `WppEmptyDowntime`, this library's `JSX.WppEmptyDowntime` (`docs/api/README.md` §1). */
+        interface WppEmptyDowntime extends WppEmptyDowntimeOwnProps {
+        }
+    }
+    namespace Components {
+        /** What the element has (`Components.WppEmptyDowntime`); `HTMLWppEmptyDowntimeElement` extends it. */
+        interface WppEmptyDowntime extends Readonly<WppEmptyDowntimeElementProps> {
+        }
+    }
+}
+declare global {
+    /** What a `WppEmptyDowntime` ref points to: its root element (`docs/api/README.md` §2.4). */
+    interface HTMLWppEmptyDowntimeElement extends WppElement<Components.WppEmptyDowntime> {
+    }
+}
+export {};

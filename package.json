@@ -1,44 +1,64 @@
 {
   "name": "@wppopen/components-library-react",
-  "description": "React bindings for components-library",
-  "version": "4.8.0",
-
-  "scripts": {
-    "clean": "rimraf lib node_modules",
-
-    "build": "tsc --project tsconfig.lib.json",
-    "build-watch": "tsc-watch --project tsconfig.lib.json --preserveWatchOutput --onSuccess \"npm run yalc-push\"",
-
-    "prebuild": "npm run build --workspace @wppopen/components-library",
-
-    "yalc-push": "dotenv-extended --path=../../.env validEnv RUN_YALC && yalc push"
-  },
-
+  "version": "5.0.0",
+  "private": true,
+  "description": "The WPP Open design system as React and TypeScript components, with no Stencil runtime.",
+  "type": "module",
+  "main": "./lib/index.js",
+  "module": "./lib/index.js",
+  "types": "./lib/index.d.ts",
   "files": [
-    "lib"
+    "lib",
+    "docs/migration",
+    "!docs/migration/*.mdx"
   ],
-
-  "main": "lib/index.js",
-
-  "peerDependencies": {
-    "@wppopen/components-library": "git+https://github.com/WPP-Public/wpp--os--platform-ui-kit.git#v4.8.0",
-
-    "react": "^17.0.0 || ^18.0.0",
-    "react-dom": "^17.0.0 || ^18.0.0"
+  "sideEffects": [
+    "**/*.css",
+    "**/*.scss"
+  ],
+  "engines": {
+    "node": "^20.19.0 || >=22.12.0"
   },
-
   "dependencies": {
-    "tslib": "2.4.0"
+    "@maskito/core": "5.0.0",
+    "@maskito/kit": "5.0.0",
+    "@maskito/phone": "5.0.0",
+    "@tiptap/core": "3.32.0",
+    "@tiptap/extension-character-count": "3.32.0",
+    "@tiptap/extension-color": "3.32.0",
+    "@tiptap/extension-image": "3.32.0",
+    "@tiptap/extension-link": "3.32.0",
+    "@tiptap/extension-placeholder": "3.32.0",
+    "@tiptap/extension-table": "3.32.0",
+    "@tiptap/extension-table-cell": "3.32.0",
+    "@tiptap/extension-table-header": "3.32.0",
+    "@tiptap/extension-table-row": "3.32.0",
+    "@tiptap/extension-task-item": "3.32.0",
+    "@tiptap/extension-task-list": "3.32.0",
+    "@tiptap/extension-text-align": "3.32.0",
+    "@tiptap/extension-text-style": "3.32.0",
+    "@tiptap/extension-typography": "3.32.0",
+    "@tiptap/extension-underline": "3.32.0",
+    "@tiptap/markdown": "3.32.0",
+    "@tiptap/pm": "3.32.0",
+    "@tiptap/starter-kit": "3.32.0",
+    "air-datepicker": "3.6.0",
+    "clsx": "^2.1.1",
+    "dompurify": "3.5.1",
+    "fflate": "0.8.3",
+    "libphonenumber-js": "1.10.57",
+    "lottie-web": "5.13.0",
+    "marked": "15.0.12",
+    "three": "0.176.0",
+    "tippy.js": "6.3.7",
+    "turndown": "7.2.4"
   },
-
-  "devDependencies": {
-    "@types/react-dom": "*",
-    "typescript": "*",
-    "tsc-watch": "^6.0.4"
+  "peerDependencies": {
+    "react": "^18.0.0",
+    "react-dom": "^18.0.0"
   },
-
-  "publishConfig": {
-    "registry": "https://github.com/WPP-Public/wpp--os--platform-ui-kit-react"
-  },
-  "repository": "https://github.com/WPP-Public/wpp--os--platform-ui-kit-react"
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/WPP-Public/wpp--os--platform-ui-kit-react.git"
+  }
 }

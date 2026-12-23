@@ -1,0 +1,2 @@
+export { WppSegmentedControl } from './WppSegmentedControl.js';
+export type { SegmentedControlItemSize, SegmentedControlValue, SegmentedControlReason, SegmentedControlChangeEventDetail, SegmentedControlItemChangeEventDetail, SegmentedControlLabelConfig, WppSegmentedControlAriaProps, WppSegmentedControlItemAriaProps, SegmentedControlLocaleInterface, WppSegmentedControlCustomEvent } from './types.js';

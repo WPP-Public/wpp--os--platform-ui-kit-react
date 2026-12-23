@@ -1,0 +1,51 @@
+// Changing the scrollbar width here means changing the gutter with it: `getScrollbarGutterWidth()`
+// in `utils/utils.ts` measures a probe that declares these same properties, and wpp-modal and
+// wpp-side-modal subtract that measurement from their body's end padding to keep the designed inset
+// symmetric. A width change here without a matching change there compensates for the old number.
+// Figma 5.0's ScrollBar (15538:11129): a 4px (size-4) background/tertiary thumb, its corners radius/xs, 24px
+// (padding/3xl) in from both ends of the track. Both standard properties stay `auto`, because Chromium (121+)
+// ignores every ::-webkit-scrollbar rule while `scrollbar-width` or `scrollbar-color` is set; Chromium and
+// Safari then use the ::-webkit-scrollbar rules below. wpp-modal and wpp-side-modal take size-4 as their gutter
+// for the same reason. Firefox has no ::-webkit-scrollbar, so it keeps the native thin scrollbar (no track
+// margin), tinted background/tertiary.
+@mixin scrollbarThin() {
+  scrollbar-width: auto;
+  scrollbar-color: auto;
+
+  @supports not selector(::-webkit-scrollbar) {
+    scrollbar-width: thin;
+    scrollbar-color: var(--wpp-color-background-tertiary) transparent;
+  }
+
+  &::-webkit-scrollbar {
+    width: var(--wpp-size-4);
+    height: var(--wpp-size-4);
+  }
+
+  // Chromium and WebKit only apply the track margins along the scrollbar's own axis, so one rule insets both
+  // orientations. No `:vertical`/`:horizontal` here: WebKit drops a track rule that combines them with `:host`.
+  &::-webkit-scrollbar-track {
+    margin: var(--wpp-padding-3xl);
+  }
+
+  // The inset shadow never shows at a 4px width (the 2px borders leave no padding box to draw in), so the
+  // thumb is painted by its background instead.
+  &::-webkit-scrollbar-thumb {
+    border: 2px solid transparent;
+    border-radius: var(--wpp-radius-xs);
+    background-color: var(--wpp-color-background-tertiary);
+    box-shadow: inset 0 0 0 2px var(--wpp-color-background-tertiary);
+  }
+}
+
+// The hovered track is one step lighter than the thumb (background/secondary); the thumb keeps its colour.
+@mixin scrollbarHover() {
+  &::-webkit-scrollbar:hover {
+    background-color: var(--wpp-color-background-secondary);
+  }
+
+  &::-webkit-scrollbar-thumb:hover {
+    border: 0 solid transparent;
+    box-shadow: inset 0 0 0 4px var(--wpp-color-background-tertiary);
+  }
+}
