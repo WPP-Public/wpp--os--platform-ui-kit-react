@@ -1,0 +1,2 @@
+export { WppMediaViewer } from './WppMediaViewer.js';
+export type { MediaViewerSize, MediaViewerNavigationMode, MediaViewerControlPanelConfig, MediaViewerStatus, MediaViewerErrorReason, MediaViewerLoadEventDetail, MediaViewerErrorEventDetail, MediaViewerZoomChangeEventDetail, MediaViewerFullscreenChangeEventDetail, MediaViewerUploadEventDetail, MediaViewerLocales, WppMediaViewerCustomEvent } from './types.js';

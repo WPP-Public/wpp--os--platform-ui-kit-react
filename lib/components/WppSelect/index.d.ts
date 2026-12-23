@@ -1,0 +1,2 @@
+export { WppSelect } from './WppSelect.js';
+export type { SelectOption, SelectDefaultOption, SelectOptionId, GetSelectOptionIdHandler, GetSelectOptionLabelHandler, SelectValue, SelectChangeEventDetail, SelectTypes, SelectSize, SelectTabElements, CombinedSelectControl, SelectOptionChangeEventDetail, SelectLocaleInterface, SelectLabelConfig, SelectChangeEventDetails, ListItemInterface, WppSelectCustomEvent } from './types.js';

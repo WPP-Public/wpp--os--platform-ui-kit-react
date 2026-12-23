@@ -1,0 +1,4369 @@
+{
+  "about": "Stencil kit (4.x, compared with 4.8.0) → Open Next (@wppopen/components-library-react 5.0), machine-readable: every rename and removal an app's code may hit. README.md in this folder explains each key and the order to apply them in.",
+  "packages": {
+    "from": [
+      "@wppopen/components-library",
+      "@wppopen/components-library-react"
+    ],
+    "to": "@wppopen/components-library-react",
+    "toVersion": "5.0.0",
+    "install": "git+https://github.com/WPP-Public/wpp--os--platform-ui-kit-react.git#v5.0.0",
+    "imports": [
+      {
+        "from": "@wppopen/components-library-react",
+        "to": "@wppopen/components-library-react",
+        "what": "components"
+      },
+      {
+        "from": "@wppopen/components-library",
+        "to": "@wppopen/components-library-react",
+        "what": "types, Components / JSX namespaces, utilities, Z_INDEX"
+      },
+      {
+        "from": "@wppopen/components-library/components",
+        "to": "@wppopen/components-library-react",
+        "what": "component types"
+      },
+      {
+        "from": "@wppopen/components-library/dist/types/components",
+        "to": "@wppopen/components-library-react",
+        "what": "Wpp<Name>CustomEvent and event detail types"
+      }
+    ],
+    "stylesheets": {
+      "toPrefix": "@wppopen/components-library-react/lib/theme/",
+      "files": [
+        "wpp-theme.css",
+        "global.css",
+        "reset.css",
+        "typography.scss",
+        "scrollbar.scss",
+        "grid.css",
+        "swiper.css",
+        "datepicker.css",
+        "ag-theme-wpp.css",
+        "ag-theme-wpp-v33.css",
+        "wpp-theme.json"
+      ],
+      "note": "map each by file name: the same files ship under lib/theme/"
+    },
+    "peerDependencies": {
+      "react": "^18.0.0",
+      "react-dom": "^18.0.0"
+    },
+    "removeDependencies": [
+      "@wppopen/components-library",
+      "@stencil/core (if only the kit needed it)"
+    ]
+  },
+  "components": [
+    {
+      "kitReact": "WppAccordion",
+      "kitTag": "wpp-accordion",
+      "react": "WppAccordion",
+      "tag": "wpp-accordion",
+      "status": "same",
+      "kitElementType": "HTMLWppAccordionElement",
+      "elementType": "HTMLWppAccordionElement",
+      "kitCustomEvent": "WppAccordionCustomEvent",
+      "customEvent": "WppAccordionCustomEvent"
+    },
+    {
+      "kitReact": "WppActionButton",
+      "kitTag": "wpp-action-button",
+      "react": "WppActionButton",
+      "tag": "wpp-action-button",
+      "status": "same",
+      "kitElementType": "HTMLWppActionButtonElement",
+      "elementType": "HTMLWppActionButtonElement"
+    },
+    {
+      "kitReact": "WppArtefact",
+      "kitTag": "wpp-artefact",
+      "react": "WppArtifactCanvas",
+      "tag": "wpp-artifact-canvas",
+      "status": "renamed",
+      "kitElementType": "HTMLWppArtefactElement",
+      "elementType": "HTMLWppArtifactCanvasElement",
+      "kitCustomEvent": "WppArtefactCustomEvent",
+      "customEvent": "WppArtifactCanvasCustomEvent"
+    },
+    {
+      "kitReact": "WppAudioPlayer",
+      "kitTag": "wpp-audio-player",
+      "react": "WppAudioPlayer",
+      "tag": "wpp-audio-player",
+      "status": "same",
+      "kitElementType": "HTMLWppAudioPlayerElement",
+      "elementType": "HTMLWppAudioPlayerElement",
+      "kitCustomEvent": "WppAudioPlayerCustomEvent",
+      "customEvent": "WppAudioPlayerCustomEvent"
+    },
+    {
+      "kitReact": "WppAutocomplete",
+      "kitTag": "wpp-autocomplete",
+      "react": "WppSelectAutocomplete",
+      "tag": "wpp-select-autocomplete",
+      "status": "renamed",
+      "kitElementType": "HTMLWppAutocompleteElement",
+      "elementType": "HTMLWppSelectAutocompleteElement",
+      "kitCustomEvent": "WppAutocompleteCustomEvent",
+      "customEvent": "WppSelectAutocompleteCustomEvent"
+    },
+    {
+      "kitReact": "WppAvatar",
+      "kitTag": "wpp-avatar",
+      "react": "WppAvatar",
+      "tag": "wpp-avatar",
+      "status": "same",
+      "kitElementType": "HTMLWppAvatarElement",
+      "elementType": "HTMLWppAvatarElement",
+      "kitCustomEvent": "WppAvatarCustomEvent",
+      "customEvent": "WppAvatarCustomEvent"
+    },
+    {
+      "kitReact": "WppAvatarGroup",
+      "kitTag": "wpp-avatar-group",
+      "react": "WppAvatarGroup",
+      "tag": "wpp-avatar-group",
+      "status": "same",
+      "kitElementType": "HTMLWppAvatarGroupElement",
+      "elementType": "HTMLWppAvatarGroupElement",
+      "kitCustomEvent": "WppAvatarGroupCustomEvent",
+      "customEvent": "WppAvatarGroupCustomEvent"
+    },
+    {
+      "kitReact": "WppBackToTopButton",
+      "kitTag": "wpp-back-to-top-button",
+      "react": "WppBackToTopButton",
+      "tag": "wpp-back-to-top-button",
+      "status": "same",
+      "kitElementType": "HTMLWppBackToTopButtonElement",
+      "elementType": "HTMLWppBackToTopButtonElement"
+    },
+    {
+      "kitReact": "WppBanner",
+      "kitTag": "wpp-banner",
+      "react": "WppBanner",
+      "tag": "wpp-banner",
+      "status": "same",
+      "kitElementType": "HTMLWppBannerElement",
+      "elementType": "HTMLWppBannerElement",
+      "kitCustomEvent": "WppBannerCustomEvent",
+      "customEvent": "WppBannerCustomEvent"
+    },
+    {
+      "kitReact": "WppBasicNode",
+      "kitTag": "wpp-basic-node",
+      "react": "WppBasicNode",
+      "tag": "wpp-basic-node",
+      "status": "same",
+      "kitElementType": "HTMLWppBasicNodeElement",
+      "elementType": "HTMLWppBasicNodeElement",
+      "kitCustomEvent": "WppBasicNodeCustomEvent",
+      "customEvent": "WppBasicNodeCustomEvent"
+    },
+    {
+      "kitReact": "WppBreadcrumb",
+      "kitTag": "wpp-breadcrumb",
+      "react": "WppBreadcrumbs",
+      "tag": "wpp-breadcrumbs",
+      "status": "renamed",
+      "kitElementType": "HTMLWppBreadcrumbElement",
+      "elementType": "HTMLWppBreadcrumbsElement",
+      "kitCustomEvent": "WppBreadcrumbCustomEvent",
+      "customEvent": "WppBreadcrumbsCustomEvent"
+    },
+    {
+      "kitReact": "WppButton",
+      "kitTag": "wpp-button",
+      "react": "WppRegularButton",
+      "tag": "wpp-regular-button",
+      "status": "renamed",
+      "kitElementType": "HTMLWppButtonElement",
+      "elementType": "HTMLWppRegularButtonElement",
+      "kitCustomEvent": "WppButtonCustomEvent",
+      "customEvent": "WppRegularButtonCustomEvent"
+    },
+    {
+      "kitReact": "WppCard",
+      "kitTag": "wpp-card",
+      "react": "WppCard",
+      "tag": "wpp-card",
+      "status": "same",
+      "kitElementType": "HTMLWppCardElement",
+      "elementType": "HTMLWppCardElement",
+      "kitCustomEvent": "WppCardCustomEvent",
+      "customEvent": "WppCardCustomEvent"
+    },
+    {
+      "kitReact": "WppCardGroup",
+      "kitTag": "wpp-card-group",
+      "react": "WppCardGroup",
+      "tag": "wpp-card-group",
+      "status": "same",
+      "kitElementType": "HTMLWppCardGroupElement",
+      "elementType": "HTMLWppCardGroupElement",
+      "kitCustomEvent": "WppCardGroupCustomEvent",
+      "customEvent": "WppCardGroupCustomEvent"
+    },
+    {
+      "kitReact": "WppChatAlert",
+      "kitTag": "wpp-chat-alert",
+      "react": "WppChatAlert",
+      "tag": "wpp-chat-alert",
+      "status": "same",
+      "kitElementType": "HTMLWppChatAlertElement",
+      "elementType": "HTMLWppChatAlertElement",
+      "kitCustomEvent": "WppChatAlertCustomEvent",
+      "customEvent": "WppChatAlertCustomEvent"
+    },
+    {
+      "kitReact": "WppChatConversation",
+      "kitTag": "wpp-chat-conversation",
+      "react": "WppChat",
+      "tag": "wpp-chat",
+      "status": "renamed",
+      "kitElementType": "HTMLWppChatConversationElement",
+      "elementType": "HTMLWppChatElement",
+      "kitCustomEvent": "WppChatConversationCustomEvent",
+      "customEvent": "WppChatCustomEvent"
+    },
+    {
+      "kitReact": "WppChatConversationMessage",
+      "kitTag": "wpp-chat-conversation-message",
+      "react": "WppChatMessage",
+      "tag": "wpp-chat-message",
+      "status": "renamed",
+      "kitElementType": "HTMLWppChatConversationMessageElement",
+      "elementType": "HTMLWppChatMessageElement",
+      "kitCustomEvent": "WppChatConversationMessageCustomEvent",
+      "customEvent": "WppChatMessageCustomEvent"
+    },
+    {
+      "kitReact": "WppChatInput",
+      "kitTag": "wpp-chat-input",
+      "react": "WppChatInput",
+      "tag": "wpp-chat-input",
+      "status": "same",
+      "kitElementType": "HTMLWppChatInputElement",
+      "elementType": "HTMLWppChatInputElement",
+      "kitCustomEvent": "WppChatInputCustomEvent",
+      "customEvent": "WppChatInputCustomEvent"
+    },
+    {
+      "kitReact": "WppChatNode",
+      "kitTag": "wpp-chat-node",
+      "react": "WppChatNode",
+      "tag": "wpp-chat-node",
+      "status": "same",
+      "kitElementType": "HTMLWppChatNodeElement",
+      "elementType": "HTMLWppChatNodeElement",
+      "kitCustomEvent": "WppChatNodeCustomEvent",
+      "customEvent": "WppChatNodeCustomEvent"
+    },
+    {
+      "kitReact": "WppChatReference",
+      "kitTag": "wpp-chat-reference",
+      "react": "WppChatQuote",
+      "tag": "wpp-chat-quote",
+      "status": "renamed",
+      "kitElementType": "HTMLWppChatReferenceElement",
+      "elementType": "HTMLWppChatQuoteElement",
+      "kitCustomEvent": "WppChatReferenceCustomEvent",
+      "customEvent": "WppChatQuoteCustomEvent"
+    },
+    {
+      "kitReact": "WppChatThinking",
+      "kitTag": "wpp-chat-thinking",
+      "react": "WppChatStatus",
+      "tag": "wpp-chat-status",
+      "status": "renamed",
+      "kitElementType": "HTMLWppChatThinkingElement",
+      "elementType": "HTMLWppChatStatusElement"
+    },
+    {
+      "kitReact": "WppCheckbox",
+      "kitTag": "wpp-checkbox",
+      "react": "WppCheckbox",
+      "tag": "wpp-checkbox",
+      "status": "same",
+      "kitElementType": "HTMLWppCheckboxElement",
+      "elementType": "HTMLWppCheckboxElement",
+      "kitCustomEvent": "WppCheckboxCustomEvent",
+      "customEvent": "WppCheckboxCustomEvent"
+    },
+    {
+      "kitReact": "WppCheckboxGroup",
+      "kitTag": "wpp-checkbox-group",
+      "react": "WppCheckboxGroup",
+      "tag": "wpp-checkbox-group",
+      "status": "same",
+      "kitElementType": "HTMLWppCheckboxGroupElement",
+      "elementType": "HTMLWppCheckboxGroupElement",
+      "kitCustomEvent": "WppCheckboxGroupCustomEvent",
+      "customEvent": "WppCheckboxGroupCustomEvent"
+    },
+    {
+      "kitReact": "WppColorPicker",
+      "kitTag": "wpp-color-picker",
+      "react": "WppColorPicker",
+      "tag": "wpp-color-picker",
+      "status": "same",
+      "kitElementType": "HTMLWppColorPickerElement",
+      "elementType": "HTMLWppColorPickerElement",
+      "kitCustomEvent": "WppColorPickerCustomEvent",
+      "customEvent": "WppColorPickerCustomEvent"
+    },
+    {
+      "kitReact": "WppCounter",
+      "kitTag": "wpp-counter",
+      "react": "WppInputCounter",
+      "tag": "wpp-input-counter",
+      "status": "renamed",
+      "kitElementType": "HTMLWppCounterElement",
+      "elementType": "HTMLWppInputCounterElement",
+      "kitCustomEvent": "WppCounterCustomEvent",
+      "customEvent": "WppInputCounterCustomEvent"
+    },
+    {
+      "kitReact": "WppDatepicker",
+      "kitTag": "wpp-datepicker",
+      "react": "WppInputDatePicker",
+      "tag": "wpp-input-date-picker",
+      "status": "renamed",
+      "kitElementType": "HTMLWppDatepickerElement",
+      "elementType": "HTMLWppInputDatePickerElement",
+      "kitCustomEvent": "WppDatepickerCustomEvent",
+      "customEvent": "WppInputDatePickerCustomEvent"
+    },
+    {
+      "kitReact": "WppDivider",
+      "kitTag": "wpp-divider",
+      "react": "WppDivider",
+      "tag": "wpp-divider",
+      "status": "same",
+      "kitElementType": "HTMLWppDividerElement",
+      "elementType": "HTMLWppDividerElement"
+    },
+    {
+      "kitReact": "WppEmpty404",
+      "kitTag": "wpp-empty-404",
+      "react": "WppEmpty404",
+      "tag": "wpp-empty-404",
+      "status": "same",
+      "kitElementType": "HTMLWppEmpty404Element",
+      "elementType": "HTMLWppEmpty404Element"
+    },
+    {
+      "kitReact": "WppEmptyCards",
+      "kitTag": "wpp-empty-cards",
+      "react": "WppEmptyCards",
+      "tag": "wpp-empty-cards",
+      "status": "same",
+      "kitElementType": "HTMLWppEmptyCardsElement",
+      "elementType": "HTMLWppEmptyCardsElement"
+    },
+    {
+      "kitReact": "WppEmptyContent",
+      "kitTag": "wpp-empty-content",
+      "react": "WppEmptyContent",
+      "tag": "wpp-empty-content",
+      "status": "same",
+      "kitElementType": "HTMLWppEmptyContentElement",
+      "elementType": "HTMLWppEmptyContentElement"
+    },
+    {
+      "kitReact": "WppEmptyDataviz",
+      "kitTag": "wpp-empty-dataviz",
+      "react": "WppEmptyDataviz",
+      "tag": "wpp-empty-dataviz",
+      "status": "same",
+      "kitElementType": "HTMLWppEmptyDatavizElement",
+      "elementType": "HTMLWppEmptyDatavizElement"
+    },
+    {
+      "kitReact": "WppEmptyDowntime",
+      "kitTag": "wpp-empty-downtime",
+      "react": "WppEmptyDowntime",
+      "tag": "wpp-empty-downtime",
+      "status": "same",
+      "kitElementType": "HTMLWppEmptyDowntimeElement",
+      "elementType": "HTMLWppEmptyDowntimeElement"
+    },
+    {
+      "kitReact": "WppEmptyError",
+      "kitTag": "wpp-empty-error",
+      "react": "WppEmptyError",
+      "tag": "wpp-empty-error",
+      "status": "same",
+      "kitElementType": "HTMLWppEmptyErrorElement",
+      "elementType": "HTMLWppEmptyErrorElement"
+    },
+    {
+      "kitReact": "WppEmptyFolder",
+      "kitTag": "wpp-empty-folder",
+      "react": "WppEmptyFolder",
+      "tag": "wpp-empty-folder",
+      "status": "same",
+      "kitElementType": "HTMLWppEmptyFolderElement",
+      "elementType": "HTMLWppEmptyFolderElement"
+    },
+    {
+      "kitReact": "WppEmptyNoAccess",
+      "kitTag": "wpp-empty-no-access",
+      "react": "WppEmptyNoAccess",
+      "tag": "wpp-empty-no-access",
+      "status": "same",
+      "kitElementType": "HTMLWppEmptyNoAccessElement",
+      "elementType": "HTMLWppEmptyNoAccessElement"
+    },
+    {
+      "kitReact": "WppEmptyNoConnection",
+      "kitTag": "wpp-empty-no-connection",
+      "react": "WppEmptyNoConnection",
+      "tag": "wpp-empty-no-connection",
+      "status": "same",
+      "kitElementType": "HTMLWppEmptyNoConnectionElement",
+      "elementType": "HTMLWppEmptyNoConnectionElement"
+    },
+    {
+      "kitReact": "WppEmptyNothingFound",
+      "kitTag": "wpp-empty-nothing-found",
+      "react": "WppEmptyNothingFound",
+      "tag": "wpp-empty-nothing-found",
+      "status": "same",
+      "kitElementType": "HTMLWppEmptyNothingFoundElement",
+      "elementType": "HTMLWppEmptyNothingFoundElement"
+    },
+    {
+      "kitReact": "WppEmptyNotifications",
+      "kitTag": "wpp-empty-notifications",
+      "react": "WppEmptyNotifications",
+      "tag": "wpp-empty-notifications",
+      "status": "same",
+      "kitElementType": "HTMLWppEmptyNotificationsElement",
+      "elementType": "HTMLWppEmptyNotificationsElement"
+    },
+    {
+      "kitReact": "WppEmptyTable",
+      "kitTag": "wpp-empty-table",
+      "react": "WppEmptyTable",
+      "tag": "wpp-empty-table",
+      "status": "same",
+      "kitElementType": "HTMLWppEmptyTableElement",
+      "elementType": "HTMLWppEmptyTableElement"
+    },
+    {
+      "kitReact": "WppExpandableCard",
+      "kitTag": "wpp-expandable-card",
+      "react": "WppCardExpandable",
+      "tag": "wpp-card-expandable",
+      "status": "renamed",
+      "kitElementType": "HTMLWppExpandableCardElement",
+      "elementType": "HTMLWppCardExpandableElement",
+      "kitCustomEvent": "WppExpandableCardCustomEvent",
+      "customEvent": "WppCardExpandableCustomEvent"
+    },
+    {
+      "kitReact": "WppFileUpload",
+      "kitTag": "wpp-file-upload",
+      "react": "WppFileUpload",
+      "tag": "wpp-file-upload",
+      "status": "same",
+      "kitElementType": "HTMLWppFileUploadElement",
+      "elementType": "HTMLWppFileUploadElement",
+      "kitCustomEvent": "WppFileUploadCustomEvent",
+      "customEvent": "WppFileUploadCustomEvent"
+    },
+    {
+      "kitReact": "WppFileUploadItem",
+      "kitTag": "wpp-file-upload-item",
+      "react": "WppFileUploadItem",
+      "tag": "wpp-file-upload-item",
+      "status": "same",
+      "kitElementType": "HTMLWppFileUploadItemElement",
+      "elementType": "HTMLWppFileUploadItemElement",
+      "kitCustomEvent": "WppFileUploadItemCustomEvent",
+      "customEvent": "WppFileUploadItemCustomEvent"
+    },
+    {
+      "kitReact": "WppFilterButton",
+      "kitTag": "wpp-filter-button",
+      "react": "WppFilterButton",
+      "tag": "wpp-filter-button",
+      "status": "same",
+      "kitElementType": "HTMLWppFilterButtonElement",
+      "elementType": "HTMLWppFilterButtonElement"
+    },
+    {
+      "kitReact": "WppFloatingButton",
+      "kitTag": "wpp-floating-button",
+      "react": "WppFloatingActionButton",
+      "tag": "wpp-floating-action-button",
+      "status": "renamed",
+      "kitElementType": "HTMLWppFloatingButtonElement",
+      "elementType": "HTMLWppFloatingActionButtonElement"
+    },
+    {
+      "kitReact": "WppFloatingToolbar",
+      "kitTag": "wpp-floating-toolbar",
+      "react": "WppFloatingToolbar",
+      "tag": "wpp-floating-toolbar",
+      "status": "same",
+      "kitElementType": "HTMLWppFloatingToolbarElement",
+      "elementType": "HTMLWppFloatingToolbarElement"
+    },
+    {
+      "kitReact": "WppFocusArtefact",
+      "kitTag": "wpp-focus-artefact",
+      "react": "WppArtifactFocus",
+      "tag": "wpp-artifact-focus",
+      "status": "renamed",
+      "kitElementType": "HTMLWppFocusArtefactElement",
+      "elementType": "HTMLWppArtifactFocusElement",
+      "kitCustomEvent": "WppFocusArtefactCustomEvent",
+      "customEvent": "WppArtifactFocusCustomEvent"
+    },
+    {
+      "kitReact": "WppFullScreenModal",
+      "kitTag": "wpp-full-screen-modal",
+      "react": "WppFullScreenModal",
+      "tag": "wpp-full-screen-modal",
+      "status": "same",
+      "kitElementType": "HTMLWppFullScreenModalElement",
+      "elementType": "HTMLWppFullScreenModalElement",
+      "kitCustomEvent": "WppFullScreenModalCustomEvent",
+      "customEvent": "WppFullScreenModalCustomEvent"
+    },
+    {
+      "kitReact": "WppGrid",
+      "kitTag": "wpp-grid",
+      "react": "WppGrid",
+      "tag": "wpp-grid",
+      "status": "same",
+      "kitElementType": "HTMLWppGridElement",
+      "elementType": "HTMLWppGridElement"
+    },
+    {
+      "kitReact": "WppHandle",
+      "kitTag": "wpp-handle",
+      "react": "WppHandle",
+      "tag": "wpp-handle",
+      "status": "same",
+      "kitElementType": "HTMLWppHandleElement",
+      "elementType": "HTMLWppHandleElement"
+    },
+    {
+      "kitReact": "WppInlineEdit",
+      "kitTag": "wpp-inline-edit",
+      "react": "WppInlineEdit",
+      "tag": "wpp-inline-edit",
+      "status": "same",
+      "kitElementType": "HTMLWppInlineEditElement",
+      "elementType": "HTMLWppInlineEditElement",
+      "kitCustomEvent": "WppInlineEditCustomEvent",
+      "customEvent": "WppInlineEditCustomEvent"
+    },
+    {
+      "kitReact": "WppInlineMessage",
+      "kitTag": "wpp-inline-message",
+      "react": "WppInlineMessage",
+      "tag": "wpp-inline-message",
+      "status": "same",
+      "kitElementType": "HTMLWppInlineMessageElement",
+      "elementType": "HTMLWppInlineMessageElement",
+      "kitCustomEvent": "WppInlineMessageCustomEvent",
+      "customEvent": "WppInlineMessageCustomEvent"
+    },
+    {
+      "kitReact": "WppInput",
+      "kitTag": "wpp-input",
+      "react": "WppInput",
+      "tag": "wpp-input",
+      "status": "same",
+      "kitElementType": "HTMLWppInputElement",
+      "elementType": "HTMLWppInputElement",
+      "kitCustomEvent": "WppInputCustomEvent",
+      "customEvent": "WppInputCustomEvent"
+    },
+    {
+      "kitReact": "WppLabel",
+      "kitTag": "wpp-label",
+      "react": "WppLabel",
+      "tag": "wpp-label",
+      "status": "same",
+      "kitElementType": "HTMLWppLabelElement",
+      "elementType": "HTMLWppLabelElement"
+    },
+    {
+      "kitReact": "WppLegend",
+      "kitTag": "wpp-legend",
+      "react": "WppDataVizLegend",
+      "tag": "wpp-data-viz-legend",
+      "status": "renamed",
+      "kitElementType": "HTMLWppLegendElement",
+      "elementType": "HTMLWppDataVizLegendElement"
+    },
+    {
+      "kitReact": "WppListItem",
+      "kitTag": "wpp-list-item",
+      "react": "WppListItem",
+      "tag": "wpp-list-item",
+      "status": "same",
+      "kitElementType": "HTMLWppListItemElement",
+      "elementType": "HTMLWppListItemElement",
+      "kitCustomEvent": "WppListItemCustomEvent",
+      "customEvent": "WppListItemCustomEvent"
+    },
+    {
+      "kitReact": "WppLoadMore",
+      "kitTag": "wpp-load-more",
+      "react": "WppLoadMore",
+      "tag": "wpp-load-more",
+      "status": "same",
+      "kitElementType": "HTMLWppLoadMoreElement",
+      "elementType": "HTMLWppLoadMoreElement",
+      "kitCustomEvent": "WppLoadMoreCustomEvent",
+      "customEvent": "WppLoadMoreCustomEvent"
+    },
+    {
+      "kitReact": "WppMediaViewer",
+      "kitTag": "wpp-media-viewer",
+      "react": "WppMediaViewer",
+      "tag": "wpp-media-viewer",
+      "status": "same",
+      "kitElementType": "HTMLWppMediaViewerElement",
+      "elementType": "HTMLWppMediaViewerElement",
+      "kitCustomEvent": "WppMediaViewerCustomEvent",
+      "customEvent": "WppMediaViewerCustomEvent"
+    },
+    {
+      "kitReact": "WppMenuContext",
+      "kitTag": "wpp-menu-context",
+      "react": "WppDropdownMenu",
+      "tag": "wpp-dropdown-menu",
+      "status": "renamed",
+      "kitElementType": "HTMLWppMenuContextElement",
+      "elementType": "HTMLWppDropdownMenuElement",
+      "kitCustomEvent": "WppMenuContextCustomEvent",
+      "customEvent": "WppDropdownMenuCustomEvent"
+    },
+    {
+      "kitReact": "WppMenuGroup",
+      "kitTag": "wpp-menu-group",
+      "react": "WppMenuGroup",
+      "tag": "wpp-menu-group",
+      "status": "same",
+      "kitElementType": "HTMLWppMenuGroupElement",
+      "elementType": "HTMLWppMenuGroupElement"
+    },
+    {
+      "kitReact": "WppModal",
+      "kitTag": "wpp-modal",
+      "react": "WppModal",
+      "tag": "wpp-modal",
+      "status": "same",
+      "kitElementType": "HTMLWppModalElement",
+      "elementType": "HTMLWppModalElement",
+      "kitCustomEvent": "WppModalCustomEvent",
+      "customEvent": "WppModalCustomEvent"
+    },
+    {
+      "kitReact": "WppMoreButton",
+      "kitTag": "wpp-more-button",
+      "react": "WppMoreButton",
+      "tag": "wpp-more-button",
+      "status": "same",
+      "kitElementType": "HTMLWppMoreButtonElement",
+      "elementType": "HTMLWppMoreButtonElement"
+    },
+    {
+      "kitReact": "WppOverlay",
+      "kitTag": "wpp-overlay",
+      "react": "WppBackdrop",
+      "tag": "wpp-backdrop",
+      "status": "renamed",
+      "kitElementType": "HTMLWppOverlayElement",
+      "elementType": "HTMLWppBackdropElement",
+      "kitCustomEvent": "WppOverlayCustomEvent",
+      "customEvent": "WppBackdropCustomEvent"
+    },
+    {
+      "kitReact": "WppPagination",
+      "kitTag": "wpp-pagination",
+      "react": "WppPagination",
+      "tag": "wpp-pagination",
+      "status": "same",
+      "kitElementType": "HTMLWppPaginationElement",
+      "elementType": "HTMLWppPaginationElement",
+      "kitCustomEvent": "WppPaginationCustomEvent",
+      "customEvent": "WppPaginationCustomEvent"
+    },
+    {
+      "kitReact": "WppPaginationItem",
+      "kitTag": "wpp-pagination-item",
+      "react": "WppPaginationItem",
+      "tag": "wpp-pagination-item",
+      "status": "same",
+      "kitElementType": "HTMLWppPaginationItemElement",
+      "elementType": "HTMLWppPaginationItemElement",
+      "kitCustomEvent": "WppPaginationItemCustomEvent",
+      "customEvent": "WppPaginationItemCustomEvent"
+    },
+    {
+      "kitReact": "WppPaginationSelect",
+      "kitTag": "wpp-pagination-select",
+      "react": "WppPaginationSelect",
+      "tag": "wpp-pagination-select",
+      "status": "same",
+      "kitElementType": "HTMLWppPaginationSelectElement",
+      "elementType": "HTMLWppPaginationSelectElement",
+      "kitCustomEvent": "WppPaginationSelectCustomEvent",
+      "customEvent": "WppPaginationSelectCustomEvent"
+    },
+    {
+      "kitReact": "WppPill",
+      "kitTag": "wpp-pill",
+      "react": "WppPill",
+      "tag": "wpp-pill",
+      "status": "same",
+      "kitElementType": "HTMLWppPillElement",
+      "elementType": "HTMLWppPillElement",
+      "kitCustomEvent": "WppPillCustomEvent",
+      "customEvent": "WppPillCustomEvent"
+    },
+    {
+      "kitReact": "WppPillGroup",
+      "kitTag": "wpp-pill-group",
+      "react": "WppPillGroup",
+      "tag": "wpp-pill-group",
+      "status": "same",
+      "kitElementType": "HTMLWppPillGroupElement",
+      "elementType": "HTMLWppPillGroupElement",
+      "kitCustomEvent": "WppPillGroupCustomEvent",
+      "customEvent": "WppPillGroupCustomEvent"
+    },
+    {
+      "kitReact": "WppPopover",
+      "kitTag": "wpp-popover",
+      "react": "WppPopover",
+      "tag": "wpp-popover",
+      "status": "same",
+      "kitElementType": "HTMLWppPopoverElement",
+      "elementType": "HTMLWppPopoverElement",
+      "kitCustomEvent": "WppPopoverCustomEvent",
+      "customEvent": "WppPopoverCustomEvent"
+    },
+    {
+      "kitReact": "WppProgressIndicator",
+      "kitTag": "wpp-progress-indicator",
+      "react": "WppProgressIndicator",
+      "tag": "wpp-progress-indicator",
+      "status": "same",
+      "kitElementType": "HTMLWppProgressIndicatorElement",
+      "elementType": "HTMLWppProgressIndicatorElement"
+    },
+    {
+      "kitReact": "WppRadio",
+      "kitTag": "wpp-radio",
+      "react": "WppRadio",
+      "tag": "wpp-radio",
+      "status": "same",
+      "kitElementType": "HTMLWppRadioElement",
+      "elementType": "HTMLWppRadioElement",
+      "kitCustomEvent": "WppRadioCustomEvent",
+      "customEvent": "WppRadioCustomEvent"
+    },
+    {
+      "kitReact": "WppRadioGroup",
+      "kitTag": "wpp-radio-group",
+      "react": "WppRadioGroup",
+      "tag": "wpp-radio-group",
+      "status": "same",
+      "kitElementType": "HTMLWppRadioGroupElement",
+      "elementType": "HTMLWppRadioGroupElement",
+      "kitCustomEvent": "WppRadioGroupCustomEvent",
+      "customEvent": "WppRadioGroupCustomEvent"
+    },
+    {
+      "kitReact": "WppRichtext",
+      "kitTag": "wpp-richtext",
+      "react": "WppInputRichText",
+      "tag": "wpp-input-rich-text",
+      "status": "renamed",
+      "kitElementType": "HTMLWppRichtextElement",
+      "elementType": "HTMLWppInputRichTextElement",
+      "kitCustomEvent": "WppRichtextCustomEvent",
+      "customEvent": "WppInputRichTextCustomEvent"
+    },
+    {
+      "kitReact": "WppRichtextCommonStyles",
+      "kitTag": "wpp-richtext-common-styles",
+      "react": "WppInputRichTextCommonStyles",
+      "tag": "wpp-input-rich-text-common-styles",
+      "status": "renamed",
+      "kitElementType": "HTMLWppRichtextCommonStylesElement",
+      "elementType": "HTMLWppInputRichTextCommonStylesElement"
+    },
+    {
+      "kitReact": "WppRichtextHtml",
+      "kitTag": "wpp-richtext-html",
+      "react": "WppInputRichTextHtml",
+      "tag": "wpp-input-rich-text-html",
+      "status": "renamed",
+      "kitElementType": "HTMLWppRichtextHtmlElement",
+      "elementType": "HTMLWppInputRichTextHtmlElement"
+    },
+    {
+      "kitReact": "WppRichtextIconLoader",
+      "kitTag": "wpp-richtext-icon-loader",
+      "react": "WppInputRichTextIconLoader",
+      "tag": "wpp-input-rich-text-icon-loader",
+      "status": "renamed",
+      "kitElementType": "HTMLWppRichtextIconLoaderElement",
+      "elementType": "HTMLWppInputRichTextIconLoaderElement"
+    },
+    {
+      "kitReact": "WppRichtextMarkdown",
+      "kitTag": "wpp-richtext-markdown",
+      "react": "WppInputRichTextMarkdown",
+      "tag": "wpp-input-rich-text-markdown",
+      "status": "renamed",
+      "kitElementType": "HTMLWppRichtextMarkdownElement",
+      "elementType": "HTMLWppInputRichTextMarkdownElement"
+    },
+    {
+      "kitReact": "WppRichtextView",
+      "kitTag": "wpp-richtext-view",
+      "react": "WppInputRichTextView",
+      "tag": "wpp-input-rich-text-view",
+      "status": "renamed",
+      "kitElementType": "HTMLWppRichtextViewElement",
+      "elementType": "HTMLWppInputRichTextViewElement"
+    },
+    {
+      "kitReact": "WppSearch",
+      "kitTag": "wpp-search",
+      "react": "WppInputSearch",
+      "tag": "wpp-input-search",
+      "status": "renamed",
+      "kitElementType": "HTMLWppSearchElement",
+      "elementType": "HTMLWppInputSearchElement",
+      "kitCustomEvent": "WppSearchCustomEvent",
+      "customEvent": "WppInputSearchCustomEvent"
+    },
+    {
+      "kitReact": "WppSegmentedControl",
+      "kitTag": "wpp-segmented-control",
+      "react": "WppSegmentedControl",
+      "tag": "wpp-segmented-control",
+      "status": "same",
+      "kitElementType": "HTMLWppSegmentedControlElement",
+      "elementType": "HTMLWppSegmentedControlElement",
+      "kitCustomEvent": "WppSegmentedControlCustomEvent",
+      "customEvent": "WppSegmentedControlCustomEvent"
+    },
+    {
+      "kitReact": "WppSegmentedControlItem",
+      "kitTag": "wpp-segmented-control-item",
+      "react": "WppSegmentedControlItem",
+      "tag": "wpp-segmented-control-item",
+      "status": "same",
+      "kitElementType": "HTMLWppSegmentedControlItemElement",
+      "elementType": "HTMLWppSegmentedControlItemElement",
+      "kitCustomEvent": "WppSegmentedControlItemCustomEvent",
+      "customEvent": "WppSegmentedControlItemCustomEvent"
+    },
+    {
+      "kitReact": "WppSelect",
+      "kitTag": "wpp-select",
+      "react": "WppSelect",
+      "tag": "wpp-select",
+      "status": "same",
+      "kitElementType": "HTMLWppSelectElement",
+      "elementType": "HTMLWppSelectElement",
+      "kitCustomEvent": "WppSelectCustomEvent",
+      "customEvent": "WppSelectCustomEvent"
+    },
+    {
+      "kitReact": "WppSideModal",
+      "kitTag": "wpp-side-modal",
+      "react": "WppSideModal",
+      "tag": "wpp-side-modal",
+      "status": "same",
+      "kitElementType": "HTMLWppSideModalElement",
+      "elementType": "HTMLWppSideModalElement",
+      "kitCustomEvent": "WppSideModalCustomEvent",
+      "customEvent": "WppSideModalCustomEvent"
+    },
+    {
+      "kitReact": "WppSidePanel",
+      "kitTag": "wpp-side-panel",
+      "react": "WppCanvasModal",
+      "tag": "wpp-canvas-modal",
+      "status": "renamed",
+      "kitElementType": "HTMLWppSidePanelElement",
+      "elementType": "HTMLWppCanvasModalElement",
+      "kitCustomEvent": "WppSidePanelCustomEvent",
+      "customEvent": "WppCanvasModalCustomEvent"
+    },
+    {
+      "kitReact": "WppSkeleton",
+      "kitTag": "wpp-skeleton",
+      "react": "WppSkeleton",
+      "tag": "wpp-skeleton",
+      "status": "same",
+      "kitElementType": "HTMLWppSkeletonElement",
+      "elementType": "HTMLWppSkeletonElement"
+    },
+    {
+      "kitReact": "WppSlider",
+      "kitTag": "wpp-slider",
+      "react": "WppSlider",
+      "tag": "wpp-slider",
+      "status": "same",
+      "kitElementType": "HTMLWppSliderElement",
+      "elementType": "HTMLWppSliderElement",
+      "kitCustomEvent": "WppSliderCustomEvent",
+      "customEvent": "WppSliderCustomEvent"
+    },
+    {
+      "kitReact": "WppSortButton",
+      "kitTag": "wpp-sort-button",
+      "react": "WppSortButton",
+      "tag": "wpp-sort-button",
+      "status": "same",
+      "kitElementType": "HTMLWppSortButtonElement",
+      "elementType": "HTMLWppSortButtonElement"
+    },
+    {
+      "kitReact": "WppSpinner",
+      "kitTag": "wpp-spinner",
+      "react": "WppSpinner",
+      "tag": "wpp-spinner",
+      "status": "same",
+      "kitElementType": "HTMLWppSpinnerElement",
+      "elementType": "HTMLWppSpinnerElement"
+    },
+    {
+      "kitReact": "WppStep",
+      "kitTag": "wpp-step",
+      "react": "WppStep",
+      "tag": "wpp-step",
+      "status": "same",
+      "kitElementType": "HTMLWppStepElement",
+      "elementType": "HTMLWppStepElement",
+      "kitCustomEvent": "WppStepCustomEvent",
+      "customEvent": "WppStepCustomEvent"
+    },
+    {
+      "kitReact": "WppStepper",
+      "kitTag": "wpp-stepper",
+      "react": "WppStepper",
+      "tag": "wpp-stepper",
+      "status": "same",
+      "kitElementType": "HTMLWppStepperElement",
+      "elementType": "HTMLWppStepperElement",
+      "kitCustomEvent": "WppStepperCustomEvent",
+      "customEvent": "WppStepperCustomEvent"
+    },
+    {
+      "kitReact": "WppStickyBar",
+      "kitTag": "wpp-sticky-bar",
+      "react": "WppTopNavSticky",
+      "tag": "wpp-top-nav-sticky",
+      "status": "renamed",
+      "kitElementType": "HTMLWppStickyBarElement",
+      "elementType": "HTMLWppTopNavStickyElement",
+      "kitCustomEvent": "WppStickyBarCustomEvent",
+      "customEvent": "WppTopNavStickyCustomEvent"
+    },
+    {
+      "kitReact": "WppTab",
+      "kitTag": "wpp-tab",
+      "react": "WppTab",
+      "tag": "wpp-tab",
+      "status": "same",
+      "kitElementType": "HTMLWppTabElement",
+      "elementType": "HTMLWppTabElement",
+      "kitCustomEvent": "WppTabCustomEvent",
+      "customEvent": "WppTabCustomEvent"
+    },
+    {
+      "kitReact": "WppTabs",
+      "kitTag": "wpp-tabs",
+      "react": "WppTabs",
+      "tag": "wpp-tabs",
+      "status": "same",
+      "kitElementType": "HTMLWppTabsElement",
+      "elementType": "HTMLWppTabsElement",
+      "kitCustomEvent": "WppTabsCustomEvent",
+      "customEvent": "WppTabsCustomEvent"
+    },
+    {
+      "kitReact": "WppTag",
+      "kitTag": "wpp-tag",
+      "react": "WppTag",
+      "tag": "wpp-tag",
+      "status": "same",
+      "kitElementType": "HTMLWppTagElement",
+      "elementType": "HTMLWppTagElement"
+    },
+    {
+      "kitReact": "WppTextareaInput",
+      "kitTag": "wpp-textarea-input",
+      "react": "WppInputTextArea",
+      "tag": "wpp-input-text-area",
+      "status": "renamed",
+      "kitElementType": "HTMLWppTextareaInputElement",
+      "elementType": "HTMLWppInputTextAreaElement",
+      "kitCustomEvent": "WppTextareaInputCustomEvent",
+      "customEvent": "WppInputTextAreaCustomEvent"
+    },
+    {
+      "kitReact": "WppTimePicker",
+      "kitTag": "wpp-time-picker",
+      "react": "WppInputTimePicker",
+      "tag": "wpp-input-time-picker",
+      "status": "renamed",
+      "kitElementType": "HTMLWppTimePickerElement",
+      "elementType": "HTMLWppInputTimePickerElement",
+      "kitCustomEvent": "WppTimePickerCustomEvent",
+      "customEvent": "WppInputTimePickerCustomEvent"
+    },
+    {
+      "kitReact": "WppToast",
+      "kitTag": "wpp-toast",
+      "react": "WppToast",
+      "tag": "wpp-toast",
+      "status": "same",
+      "kitElementType": "HTMLWppToastElement",
+      "elementType": "HTMLWppToastElement",
+      "kitCustomEvent": "WppToastCustomEvent",
+      "customEvent": "WppToastCustomEvent"
+    },
+    {
+      "kitReact": "WppToastContainer",
+      "kitTag": "wpp-toast-container",
+      "react": "WppToastContainer",
+      "tag": "wpp-toast-container",
+      "status": "same",
+      "kitElementType": "HTMLWppToastContainerElement",
+      "elementType": "HTMLWppToastContainerElement"
+    },
+    {
+      "kitReact": "WppToggle",
+      "kitTag": "wpp-toggle",
+      "react": "WppToggle",
+      "tag": "wpp-toggle",
+      "status": "same",
+      "kitElementType": "HTMLWppToggleElement",
+      "elementType": "HTMLWppToggleElement",
+      "kitCustomEvent": "WppToggleCustomEvent",
+      "customEvent": "WppToggleCustomEvent"
+    },
+    {
+      "kitReact": "WppTooltip",
+      "kitTag": "wpp-tooltip",
+      "react": "WppTooltip",
+      "tag": "wpp-tooltip",
+      "status": "same",
+      "kitElementType": "HTMLWppTooltipElement",
+      "elementType": "HTMLWppTooltipElement"
+    },
+    {
+      "kitReact": "WppTree",
+      "kitTag": "wpp-tree",
+      "react": "WppTree",
+      "tag": "wpp-tree",
+      "status": "same",
+      "kitElementType": "HTMLWppTreeElement",
+      "elementType": "HTMLWppTreeElement",
+      "kitCustomEvent": "WppTreeCustomEvent",
+      "customEvent": "WppTreeCustomEvent"
+    },
+    {
+      "kitReact": "WppTreeItem",
+      "kitTag": "wpp-tree-item",
+      "react": "WppTreeItem",
+      "tag": "wpp-tree-item",
+      "status": "same",
+      "kitElementType": "HTMLWppTreeItemElement",
+      "elementType": "HTMLWppTreeItemElement",
+      "kitCustomEvent": "WppTreeItemCustomEvent",
+      "customEvent": "WppTreeItemCustomEvent"
+    },
+    {
+      "kitReact": "WppTypography",
+      "kitTag": "wpp-typography",
+      "react": "WppTypography",
+      "tag": "wpp-typography",
+      "status": "same",
+      "kitElementType": "HTMLWppTypographyElement",
+      "elementType": "HTMLWppTypographyElement"
+    },
+    {
+      "kitReact": "WppVideoPlayer",
+      "kitTag": "wpp-video-player",
+      "react": "WppVideoPlayer",
+      "tag": "wpp-video-player",
+      "status": "same",
+      "kitElementType": "HTMLWppVideoPlayerElement",
+      "elementType": "HTMLWppVideoPlayerElement"
+    }
+  ],
+  "icons": {
+    "pattern": "WppIcon*",
+    "count": 514,
+    "renamed": false,
+    "sizeMap": {
+      "s": "sm",
+      "m": "md"
+    }
+  },
+  "removed": [
+    {
+      "kitReact": "WppLegacyAutocomplete",
+      "kitTag": "wpp-legacy-autocomplete",
+      "note": "The legacy autocomplete"
+    },
+    {
+      "kitReact": "WppLegacyAvatar",
+      "kitTag": "wpp-legacy-avatar",
+      "note": "The legacy avatar"
+    },
+    {
+      "kitReact": "WppLegacyCounter",
+      "kitTag": "wpp-legacy-counter",
+      "note": "The legacy counter"
+    },
+    {
+      "kitReact": "WppLegacyStickyBar",
+      "kitTag": "wpp-legacy-sticky-bar",
+      "note": "The legacy sticky bar"
+    },
+    {
+      "kitReact": "WppLegacyTopbar",
+      "kitTag": "wpp-legacy-topbar",
+      "note": "The legacy top bar"
+    },
+    {
+      "kitReact": "WppLegacyTopbarItem",
+      "kitTag": "wpp-legacy-topbar-item",
+      "note": "Its item"
+    },
+    {
+      "kitReact": "WppNavSidebar",
+      "kitTag": "wpp-nav-sidebar",
+      "note": "The app sidebar; Z_INDEX.NAV_SIDEBAR went with it"
+    },
+    {
+      "kitReact": "WppNavSidebarItem",
+      "kitTag": "wpp-nav-sidebar-item",
+      "note": "Its item"
+    },
+    {
+      "kitReact": "WppNavigationItem",
+      "kitTag": "wpp-navigation-item",
+      "note": "Used only by the top bar"
+    },
+    {
+      "kitReact": "WppTopbar",
+      "kitTag": "wpp-topbar",
+      "note": "The app top bar; Z_INDEX.TOPBAR, Z_INDEX.TOPBAR_MENU and --wpp-topbar-menu-list-max-height went with it"
+    },
+    {
+      "kitReact": "WppTopbarItem",
+      "kitTag": "wpp-topbar-item",
+      "note": "Its item"
+    },
+    {
+      "kitReact": "WppInternalLabel",
+      "kitTag": "wpp-internal-label",
+      "note": "The kit label's internal part, which its React package also exported; WppLabel draws the label"
+    }
+  ],
+  "added": [],
+  "props": [
+    {
+      "component": "WppArtifactCanvas",
+      "kitComponent": "WppArtefact",
+      "from": "artefactTitle",
+      "to": "artifactTitle",
+      "change": "renamed"
+    },
+    {
+      "component": "WppArtifactFocus",
+      "kitComponent": "WppFocusArtefact",
+      "from": "artefactTitle",
+      "to": "artifactTitle",
+      "change": "renamed"
+    },
+    {
+      "component": "WppAvatar",
+      "kitComponent": "WppAvatar",
+      "from": null,
+      "to": "locales",
+      "change": "added"
+    },
+    {
+      "component": "WppAvatarGroup",
+      "kitComponent": "WppAvatarGroup",
+      "from": null,
+      "to": "locales",
+      "change": "added"
+    },
+    {
+      "component": "WppBanner",
+      "kitComponent": "WppBanner",
+      "from": null,
+      "to": "locales",
+      "change": "added"
+    },
+    {
+      "component": "WppChat",
+      "kitComponent": "WppChatConversation",
+      "from": "assistantAvatarConfig",
+      "to": null,
+      "change": "removed"
+    },
+    {
+      "component": "WppChat",
+      "kitComponent": "WppChatConversation",
+      "from": "userAvatarConfig",
+      "to": null,
+      "change": "removed"
+    },
+    {
+      "component": "WppChatInput",
+      "kitComponent": "WppChatInput",
+      "from": "charactersLimit",
+      "to": null,
+      "change": "removed"
+    },
+    {
+      "component": "WppChatInput",
+      "kitComponent": "WppChatInput",
+      "from": "models",
+      "to": "modelOptions",
+      "change": "renamed"
+    },
+    {
+      "component": "WppChatInput",
+      "kitComponent": "WppChatInput",
+      "from": "selectedModel",
+      "to": "model",
+      "change": "renamed"
+    },
+    {
+      "component": "WppChatInput",
+      "kitComponent": "WppChatInput",
+      "from": null,
+      "to": "onWppActionClick",
+      "change": "added"
+    },
+    {
+      "component": "WppChatInput",
+      "kitComponent": "WppChatInput",
+      "from": "enableAttach",
+      "to": null,
+      "change": "removed"
+    },
+    {
+      "component": "WppChatInput",
+      "kitComponent": "WppChatInput",
+      "from": "placeholder",
+      "to": null,
+      "change": "removed"
+    },
+    {
+      "component": "WppChatInput",
+      "kitComponent": "WppChatInput",
+      "from": "textareaAriaLabel",
+      "to": null,
+      "change": "removed"
+    },
+    {
+      "component": "WppChatInput",
+      "kitComponent": "WppChatInput",
+      "from": "textareaId",
+      "to": null,
+      "change": "removed"
+    },
+    {
+      "component": "WppChatInput",
+      "kitComponent": "WppChatInput",
+      "from": "textareaName",
+      "to": null,
+      "change": "removed"
+    },
+    {
+      "component": "WppChatInput",
+      "kitComponent": "WppChatInput",
+      "from": "withSelect",
+      "to": null,
+      "change": "removed"
+    },
+    {
+      "component": "WppChatMessage",
+      "kitComponent": "WppChatConversationMessage",
+      "from": "menuContextListItems",
+      "to": null,
+      "change": "removed"
+    },
+    {
+      "component": "WppChatMessage",
+      "kitComponent": "WppChatConversationMessage",
+      "from": "assistantAvatarConfig",
+      "to": null,
+      "change": "removed"
+    },
+    {
+      "component": "WppChatMessage",
+      "kitComponent": "WppChatConversationMessage",
+      "from": "sourcesActionConfig",
+      "to": null,
+      "change": "removed"
+    },
+    {
+      "component": "WppChatMessage",
+      "kitComponent": "WppChatConversationMessage",
+      "from": "userAvatarConfig",
+      "to": null,
+      "change": "removed"
+    },
+    {
+      "component": "WppChatNode",
+      "kitComponent": "WppChatNode",
+      "from": "models",
+      "to": "modelOptions",
+      "change": "renamed"
+    },
+    {
+      "component": "WppChatNode",
+      "kitComponent": "WppChatNode",
+      "from": "selectedModel",
+      "to": "model",
+      "change": "renamed"
+    },
+    {
+      "component": "WppChatNode",
+      "kitComponent": "WppChatNode",
+      "from": "selectedModelId",
+      "to": null,
+      "change": "removed"
+    },
+    {
+      "component": "WppChatNode",
+      "kitComponent": "WppChatNode",
+      "from": null,
+      "to": "errorMessage",
+      "change": "added"
+    },
+    {
+      "component": "WppChatNode",
+      "kitComponent": "WppChatNode",
+      "from": null,
+      "to": "onWppDismissError",
+      "change": "added"
+    },
+    {
+      "component": "WppChatNode",
+      "kitComponent": "WppChatNode",
+      "from": "titleIcon",
+      "to": null,
+      "change": "removed"
+    },
+    {
+      "component": "WppCheckbox",
+      "kitComponent": "WppCheckbox",
+      "from": "maxMessageLength",
+      "to": "maxHelperTextLength",
+      "change": "renamed"
+    },
+    {
+      "component": "WppCheckbox",
+      "kitComponent": "WppCheckbox",
+      "from": "message",
+      "to": "helperText",
+      "change": "renamed"
+    },
+    {
+      "component": "WppCheckbox",
+      "kitComponent": "WppCheckbox",
+      "from": "messageType",
+      "to": "helperTextType",
+      "change": "renamed"
+    },
+    {
+      "component": "WppCheckboxGroup",
+      "kitComponent": "WppCheckboxGroup",
+      "from": "maxMessageLength",
+      "to": "maxHelperTextLength",
+      "change": "renamed"
+    },
+    {
+      "component": "WppCheckboxGroup",
+      "kitComponent": "WppCheckboxGroup",
+      "from": "message",
+      "to": "helperText",
+      "change": "renamed"
+    },
+    {
+      "component": "WppCheckboxGroup",
+      "kitComponent": "WppCheckboxGroup",
+      "from": "messageType",
+      "to": "helperTextType",
+      "change": "renamed"
+    },
+    {
+      "component": "WppFileUpload",
+      "kitComponent": "WppFileUpload",
+      "from": "maxMessageLength",
+      "to": "maxHelperTextLength",
+      "change": "renamed"
+    },
+    {
+      "component": "WppFileUpload",
+      "kitComponent": "WppFileUpload",
+      "from": "message",
+      "to": "helperText",
+      "change": "renamed"
+    },
+    {
+      "component": "WppFileUpload",
+      "kitComponent": "WppFileUpload",
+      "from": "messageType",
+      "to": "helperTextType",
+      "change": "renamed"
+    },
+    {
+      "component": "WppHandle",
+      "kitComponent": "WppHandle",
+      "from": "color",
+      "to": null,
+      "change": "removed"
+    },
+    {
+      "component": "WppHandle",
+      "kitComponent": "WppHandle",
+      "from": "isLoading",
+      "to": null,
+      "change": "removed"
+    },
+    {
+      "component": "WppHandle",
+      "kitComponent": "WppHandle",
+      "from": "isSelected",
+      "to": null,
+      "change": "removed"
+    },
+    {
+      "component": "WppHandle",
+      "kitComponent": "WppHandle",
+      "from": null,
+      "to": "connected",
+      "change": "added"
+    },
+    {
+      "component": "WppInput",
+      "kitComponent": "WppInput",
+      "from": "maxMessageLength",
+      "to": "maxHelperTextLength",
+      "change": "renamed"
+    },
+    {
+      "component": "WppInput",
+      "kitComponent": "WppInput",
+      "from": "message",
+      "to": "helperText",
+      "change": "renamed"
+    },
+    {
+      "component": "WppInput",
+      "kitComponent": "WppInput",
+      "from": "messageType",
+      "to": "helperTextType",
+      "change": "renamed"
+    },
+    {
+      "component": "WppInput",
+      "kitComponent": "WppInput",
+      "from": "onWppChangeExtra",
+      "to": null,
+      "change": "removed"
+    },
+    {
+      "component": "WppInputCounter",
+      "kitComponent": "WppCounter",
+      "from": "maxMessageLength",
+      "to": "maxHelperTextLength",
+      "change": "renamed"
+    },
+    {
+      "component": "WppInputCounter",
+      "kitComponent": "WppCounter",
+      "from": "message",
+      "to": "helperText",
+      "change": "renamed"
+    },
+    {
+      "component": "WppInputCounter",
+      "kitComponent": "WppCounter",
+      "from": "messageType",
+      "to": "helperTextType",
+      "change": "renamed"
+    },
+    {
+      "component": "WppInputCounter",
+      "kitComponent": "WppCounter",
+      "from": "withButtons",
+      "to": null,
+      "change": "removed"
+    },
+    {
+      "component": "WppInputDatePicker",
+      "kitComponent": "WppDatepicker",
+      "from": "maxMessageLength",
+      "to": "maxHelperTextLength",
+      "change": "renamed"
+    },
+    {
+      "component": "WppInputDatePicker",
+      "kitComponent": "WppDatepicker",
+      "from": "message",
+      "to": "helperText",
+      "change": "renamed"
+    },
+    {
+      "component": "WppInputDatePicker",
+      "kitComponent": "WppDatepicker",
+      "from": "messageType",
+      "to": "helperTextType",
+      "change": "renamed"
+    },
+    {
+      "component": "WppInputRichText",
+      "kitComponent": "WppRichtext",
+      "from": "charactersLimit",
+      "to": "characterLimit",
+      "change": "renamed"
+    },
+    {
+      "component": "WppInputRichText",
+      "kitComponent": "WppRichtext",
+      "from": "maxMessageLength",
+      "to": "maxHelperTextLength",
+      "change": "renamed"
+    },
+    {
+      "component": "WppInputRichText",
+      "kitComponent": "WppRichtext",
+      "from": "message",
+      "to": "helperText",
+      "change": "renamed"
+    },
+    {
+      "component": "WppInputRichText",
+      "kitComponent": "WppRichtext",
+      "from": "messageType",
+      "to": "helperTextType",
+      "change": "renamed"
+    },
+    {
+      "component": "WppInputRichText",
+      "kitComponent": "WppRichtext",
+      "from": "preserveWhitespace",
+      "to": null,
+      "change": "removed"
+    },
+    {
+      "component": "WppInputRichTextView",
+      "kitComponent": "WppRichtextView",
+      "from": "preserveWhitespace",
+      "to": null,
+      "change": "removed"
+    },
+    {
+      "component": "WppInputSearch",
+      "kitComponent": "WppSearch",
+      "from": "maxMessageLength",
+      "to": "maxHelperTextLength",
+      "change": "renamed"
+    },
+    {
+      "component": "WppInputSearch",
+      "kitComponent": "WppSearch",
+      "from": "message",
+      "to": "helperText",
+      "change": "renamed"
+    },
+    {
+      "component": "WppInputSearch",
+      "kitComponent": "WppSearch",
+      "from": "messageType",
+      "to": "helperTextType",
+      "change": "renamed"
+    },
+    {
+      "component": "WppInputTextArea",
+      "kitComponent": "WppTextareaInput",
+      "from": "charactersLimit",
+      "to": "characterLimit",
+      "change": "renamed"
+    },
+    {
+      "component": "WppInputTextArea",
+      "kitComponent": "WppTextareaInput",
+      "from": "maxMessageLength",
+      "to": "maxHelperTextLength",
+      "change": "renamed"
+    },
+    {
+      "component": "WppInputTextArea",
+      "kitComponent": "WppTextareaInput",
+      "from": "message",
+      "to": "helperText",
+      "change": "renamed"
+    },
+    {
+      "component": "WppInputTextArea",
+      "kitComponent": "WppTextareaInput",
+      "from": "messageType",
+      "to": "helperTextType",
+      "change": "renamed"
+    },
+    {
+      "component": "WppInputTimePicker",
+      "kitComponent": "WppTimePicker",
+      "from": "maxMessageLength",
+      "to": "maxHelperTextLength",
+      "change": "renamed"
+    },
+    {
+      "component": "WppInputTimePicker",
+      "kitComponent": "WppTimePicker",
+      "from": "message",
+      "to": "helperText",
+      "change": "renamed"
+    },
+    {
+      "component": "WppInputTimePicker",
+      "kitComponent": "WppTimePicker",
+      "from": "messageType",
+      "to": "helperTextType",
+      "change": "renamed"
+    },
+    {
+      "component": "WppPill",
+      "kitComponent": "WppPill",
+      "from": "maxLength",
+      "to": null,
+      "change": "removed"
+    },
+    {
+      "component": "WppPill",
+      "kitComponent": "WppPill",
+      "from": "size",
+      "to": null,
+      "change": "removed"
+    },
+    {
+      "component": "WppPillGroup",
+      "kitComponent": "WppPillGroup",
+      "from": "size",
+      "to": null,
+      "change": "removed"
+    },
+    {
+      "component": "WppProgressIndicator",
+      "kitComponent": "WppProgressIndicator",
+      "from": "label",
+      "to": null,
+      "change": "removed"
+    },
+    {
+      "component": "WppRadioGroup",
+      "kitComponent": "WppRadioGroup",
+      "from": "maxMessageLength",
+      "to": "maxHelperTextLength",
+      "change": "renamed"
+    },
+    {
+      "component": "WppRadioGroup",
+      "kitComponent": "WppRadioGroup",
+      "from": "message",
+      "to": "helperText",
+      "change": "renamed"
+    },
+    {
+      "component": "WppRadioGroup",
+      "kitComponent": "WppRadioGroup",
+      "from": "messageType",
+      "to": "helperTextType",
+      "change": "renamed"
+    },
+    {
+      "component": "WppSelect",
+      "kitComponent": "WppSelect",
+      "from": "maxMessageLength",
+      "to": "maxHelperTextLength",
+      "change": "renamed"
+    },
+    {
+      "component": "WppSelect",
+      "kitComponent": "WppSelect",
+      "from": "message",
+      "to": "helperText",
+      "change": "renamed"
+    },
+    {
+      "component": "WppSelect",
+      "kitComponent": "WppSelect",
+      "from": "messageInTooltip",
+      "to": "helperTextInTooltip",
+      "change": "renamed"
+    },
+    {
+      "component": "WppSelect",
+      "kitComponent": "WppSelect",
+      "from": "messageType",
+      "to": "helperTextType",
+      "change": "renamed"
+    },
+    {
+      "component": "WppSelectAutocomplete",
+      "kitComponent": "WppAutocomplete",
+      "from": "maxMessageLength",
+      "to": "maxHelperTextLength",
+      "change": "renamed"
+    },
+    {
+      "component": "WppSelectAutocomplete",
+      "kitComponent": "WppAutocomplete",
+      "from": "message",
+      "to": "helperText",
+      "change": "renamed"
+    },
+    {
+      "component": "WppSelectAutocomplete",
+      "kitComponent": "WppAutocomplete",
+      "from": "messageType",
+      "to": "helperTextType",
+      "change": "renamed"
+    },
+    {
+      "component": "WppStep",
+      "kitComponent": "WppStep",
+      "from": null,
+      "to": "locales",
+      "change": "added"
+    },
+    {
+      "component": "WppTag",
+      "kitComponent": "WppTag",
+      "from": "maxLabelLength",
+      "to": null,
+      "change": "removed"
+    },
+    {
+      "component": "WppToast",
+      "kitComponent": "WppToast",
+      "from": null,
+      "to": "locales",
+      "change": "added"
+    },
+    {
+      "component": "WppToastContainer",
+      "kitComponent": "WppToastContainer",
+      "from": null,
+      "to": "locales",
+      "change": "added"
+    }
+  ],
+  "propValues": {
+    "sizes": [
+      {
+        "component": "WppAccordion",
+        "prop": "size",
+        "from": [
+          "s",
+          "m",
+          "l",
+          "xl",
+          "2xl"
+        ],
+        "to": [
+          "sm",
+          "md",
+          "lg",
+          "xl",
+          "2xl"
+        ],
+        "kitDefault": "l",
+        "default": "lg",
+        "map": {
+          "s": "sm",
+          "m": "md",
+          "l": "lg"
+        }
+      },
+      {
+        "component": "WppArtifactCanvas",
+        "prop": "size",
+        "from": [
+          "xs",
+          "s",
+          "m",
+          "l",
+          "xl"
+        ],
+        "to": [
+          "xs",
+          "sm",
+          "md",
+          "lg",
+          "xl"
+        ],
+        "kitDefault": null,
+        "default": "xs",
+        "map": {
+          "s": "sm",
+          "m": "md",
+          "l": "lg"
+        }
+      },
+      {
+        "component": "WppAvatar",
+        "prop": "size",
+        "from": [
+          "xs",
+          "s",
+          "m",
+          "l",
+          "xl",
+          "2xl",
+          "3xl",
+          "4xl"
+        ],
+        "to": [
+          "xs",
+          "sm",
+          "md",
+          "lg",
+          "xl",
+          "2xl",
+          "3xl",
+          "4xl"
+        ],
+        "kitDefault": null,
+        "default": "xs",
+        "map": {
+          "s": "sm",
+          "m": "md",
+          "l": "lg"
+        }
+      },
+      {
+        "component": "WppAvatarGroup",
+        "prop": "size",
+        "from": [
+          "xs",
+          "s"
+        ],
+        "to": [
+          "xs",
+          "sm"
+        ],
+        "kitDefault": null,
+        "default": "xs",
+        "map": {
+          "s": "sm"
+        }
+      },
+      {
+        "component": "WppCard",
+        "prop": "size",
+        "from": [
+          "none",
+          "s",
+          "m",
+          "l",
+          "xl",
+          "2xl"
+        ],
+        "to": [
+          "none",
+          "sm",
+          "md",
+          "lg",
+          "xl",
+          "2xl"
+        ],
+        "kitDefault": "m",
+        "default": "md",
+        "map": {
+          "s": "sm",
+          "m": "md",
+          "l": "lg"
+        }
+      },
+      {
+        "component": "WppCardExpandable",
+        "prop": "size",
+        "from": [
+          "s",
+          "m",
+          "l",
+          "xl",
+          "2xl"
+        ],
+        "to": [
+          "sm",
+          "md",
+          "lg",
+          "xl",
+          "2xl"
+        ],
+        "kitDefault": "s",
+        "default": "sm",
+        "map": {
+          "s": "sm",
+          "m": "md",
+          "l": "lg"
+        }
+      },
+      {
+        "component": "WppCardGroup",
+        "prop": "size",
+        "from": [
+          "s",
+          "m",
+          "l",
+          "xl",
+          "2xl"
+        ],
+        "to": [
+          "sm",
+          "md",
+          "lg",
+          "xl",
+          "2xl"
+        ],
+        "kitDefault": "m",
+        "default": "md",
+        "map": {
+          "s": "sm",
+          "m": "md",
+          "l": "lg"
+        }
+      },
+      {
+        "component": "WppChat",
+        "prop": "chatInputConfig.size",
+        "from": [
+          "s",
+          "m"
+        ],
+        "to": [
+          "sm",
+          "md"
+        ],
+        "kitDefault": null,
+        "default": null,
+        "map": {
+          "s": "sm",
+          "m": "md"
+        }
+      },
+      {
+        "component": "WppChatInput",
+        "prop": "size",
+        "from": [
+          "s",
+          "m"
+        ],
+        "to": [
+          "sm",
+          "md"
+        ],
+        "kitDefault": "m",
+        "default": "md",
+        "map": {
+          "s": "sm",
+          "m": "md"
+        }
+      },
+      {
+        "component": "WppChatNode",
+        "prop": "size",
+        "from": [
+          "s",
+          "m"
+        ],
+        "to": [
+          "sm",
+          "md"
+        ],
+        "kitDefault": "m",
+        "default": "md",
+        "map": {
+          "s": "sm",
+          "m": "md"
+        }
+      },
+      {
+        "component": "WppIcon* (every icon)",
+        "prop": "size",
+        "from": [
+          "s",
+          "m"
+        ],
+        "to": [
+          "sm",
+          "md"
+        ],
+        "kitDefault": null,
+        "default": "md",
+        "map": {
+          "s": "sm",
+          "m": "md"
+        }
+      },
+      {
+        "component": "WppInlineMessage",
+        "prop": "size",
+        "from": [
+          "s",
+          "m",
+          "l"
+        ],
+        "to": [
+          "sm",
+          "md",
+          "lg"
+        ],
+        "kitDefault": "s",
+        "default": "sm",
+        "map": {
+          "s": "sm",
+          "m": "md",
+          "l": "lg"
+        }
+      },
+      {
+        "component": "WppInput",
+        "prop": "size",
+        "from": [
+          "s",
+          "m"
+        ],
+        "to": [
+          "sm",
+          "md"
+        ],
+        "kitDefault": "m",
+        "default": "md",
+        "map": {
+          "s": "sm",
+          "m": "md"
+        }
+      },
+      {
+        "component": "WppInputCounter",
+        "prop": "size",
+        "from": [
+          "s",
+          "m"
+        ],
+        "to": [
+          "sm",
+          "md"
+        ],
+        "kitDefault": "m",
+        "default": "md",
+        "map": {
+          "s": "sm",
+          "m": "md"
+        }
+      },
+      {
+        "component": "WppInputDatePicker",
+        "prop": "size",
+        "from": [
+          "s",
+          "m"
+        ],
+        "to": [
+          "sm",
+          "md"
+        ],
+        "kitDefault": "m",
+        "default": "md",
+        "map": {
+          "s": "sm",
+          "m": "md"
+        }
+      },
+      {
+        "component": "WppInputSearch",
+        "prop": "size",
+        "from": [
+          "s",
+          "m"
+        ],
+        "to": [
+          "sm",
+          "md"
+        ],
+        "kitDefault": "m",
+        "default": "md",
+        "map": {
+          "s": "sm",
+          "m": "md"
+        }
+      },
+      {
+        "component": "WppInputTextArea",
+        "prop": "size",
+        "from": [
+          "s",
+          "m"
+        ],
+        "to": [
+          "sm",
+          "md"
+        ],
+        "kitDefault": "m",
+        "default": "md",
+        "map": {
+          "s": "sm",
+          "m": "md"
+        }
+      },
+      {
+        "component": "WppInputTimePicker",
+        "prop": "size",
+        "from": [
+          "s",
+          "m"
+        ],
+        "to": [
+          "sm",
+          "md"
+        ],
+        "kitDefault": "m",
+        "default": "md",
+        "map": {
+          "s": "sm",
+          "m": "md"
+        }
+      },
+      {
+        "component": "WppModal",
+        "prop": "size",
+        "from": [
+          "s",
+          "m"
+        ],
+        "to": [
+          "sm",
+          "md"
+        ],
+        "kitDefault": "s",
+        "default": "sm",
+        "map": {
+          "s": "sm",
+          "m": "md"
+        }
+      },
+      {
+        "component": "WppMoreButton",
+        "prop": "size",
+        "from": [
+          "s",
+          "m"
+        ],
+        "to": [
+          "sm",
+          "md"
+        ],
+        "kitDefault": "m",
+        "default": "md",
+        "map": {
+          "s": "sm",
+          "m": "md"
+        }
+      },
+      {
+        "component": "WppRadio",
+        "prop": "size",
+        "from": [
+          "s",
+          "m"
+        ],
+        "to": [
+          "sm",
+          "md"
+        ],
+        "kitDefault": "m",
+        "default": "md",
+        "map": {
+          "s": "sm",
+          "m": "md"
+        }
+      },
+      {
+        "component": "WppRegularButton",
+        "prop": "size",
+        "from": [
+          "s",
+          "m"
+        ],
+        "to": [
+          "sm",
+          "md"
+        ],
+        "kitDefault": "m",
+        "default": "md",
+        "map": {
+          "s": "sm",
+          "m": "md"
+        }
+      },
+      {
+        "component": "WppSegmentedControl",
+        "prop": "size",
+        "from": [
+          "s",
+          "m"
+        ],
+        "to": [
+          "sm",
+          "md"
+        ],
+        "kitDefault": "m",
+        "default": "md",
+        "map": {
+          "s": "sm",
+          "m": "md"
+        }
+      },
+      {
+        "component": "WppSegmentedControlItem",
+        "prop": "size",
+        "from": [
+          "s",
+          "m"
+        ],
+        "to": [
+          "sm",
+          "md"
+        ],
+        "kitDefault": "m",
+        "default": "md",
+        "map": {
+          "s": "sm",
+          "m": "md"
+        }
+      },
+      {
+        "component": "WppSelect",
+        "prop": "size",
+        "from": [
+          "s",
+          "m"
+        ],
+        "to": [
+          "sm",
+          "md"
+        ],
+        "kitDefault": "m",
+        "default": "md",
+        "map": {
+          "s": "sm",
+          "m": "md"
+        }
+      },
+      {
+        "component": "WppSelectAutocomplete",
+        "prop": "size",
+        "from": [
+          "s",
+          "m"
+        ],
+        "to": [
+          "sm",
+          "md"
+        ],
+        "kitDefault": "m",
+        "default": "md",
+        "map": {
+          "s": "sm",
+          "m": "md"
+        }
+      },
+      {
+        "component": "WppSideModal",
+        "prop": "size",
+        "from": [
+          "s",
+          "m",
+          "l",
+          "xl",
+          "2xl"
+        ],
+        "to": [
+          "sm",
+          "md",
+          "lg",
+          "xl",
+          "2xl"
+        ],
+        "kitDefault": null,
+        "default": null,
+        "map": {
+          "s": "sm",
+          "m": "md",
+          "l": "lg"
+        }
+      },
+      {
+        "component": "WppSlider",
+        "prop": "size",
+        "from": [
+          "s",
+          "m"
+        ],
+        "to": [
+          "sm",
+          "md"
+        ],
+        "kitDefault": "m",
+        "default": "md",
+        "map": {
+          "s": "sm",
+          "m": "md"
+        }
+      },
+      {
+        "component": "WppSpinner",
+        "prop": "size",
+        "from": [
+          "s",
+          "m",
+          "l"
+        ],
+        "to": [
+          "sm",
+          "md",
+          "lg"
+        ],
+        "kitDefault": "s",
+        "default": "sm",
+        "map": {
+          "s": "sm",
+          "m": "md",
+          "l": "lg"
+        }
+      },
+      {
+        "component": "WppTab",
+        "prop": "size",
+        "from": [
+          "s",
+          "m"
+        ],
+        "to": [
+          "sm",
+          "md"
+        ],
+        "kitDefault": "m",
+        "default": "md",
+        "map": {
+          "s": "sm",
+          "m": "md"
+        }
+      },
+      {
+        "component": "WppTabs",
+        "prop": "size",
+        "from": [
+          "s",
+          "m"
+        ],
+        "to": [
+          "sm",
+          "md"
+        ],
+        "kitDefault": "m",
+        "default": "md",
+        "map": {
+          "s": "sm",
+          "m": "md"
+        }
+      },
+      {
+        "component": "WppToggle",
+        "prop": "size",
+        "from": [
+          "s",
+          "m"
+        ],
+        "to": [
+          "sm",
+          "md"
+        ],
+        "kitDefault": "m",
+        "default": "md",
+        "map": {
+          "s": "sm",
+          "m": "md"
+        }
+      },
+      {
+        "component": "WppTopNavSticky",
+        "prop": "tabSize",
+        "from": [
+          "s",
+          "m"
+        ],
+        "to": [
+          "sm",
+          "md"
+        ],
+        "kitDefault": "s",
+        "default": "sm",
+        "map": {
+          "s": "sm",
+          "m": "md"
+        }
+      }
+    ],
+    "typography": {
+      "appliesTo": [
+        "WppTypography.type",
+        "WppLabel.typography",
+        "WppListItem.labelTypography.type",
+        "WppListItem.captionTypography.type"
+      ],
+      "kitDefault": "m-body",
+      "default": "body-md-base",
+      "map": [
+        {
+          "from": "5xl-display",
+          "to": "display-5xl-base",
+          "lost": null
+        },
+        {
+          "from": "5xl-display-light",
+          "to": "display-5xl-base",
+          "lost": "font-weight 400"
+        },
+        {
+          "from": "5xl-display-strong",
+          "to": "display-5xl-base",
+          "lost": "font-weight 700"
+        },
+        {
+          "from": "5xl-display-emphasis",
+          "to": "display-5xl-base",
+          "lost": "italic"
+        },
+        {
+          "from": "4xl-display",
+          "to": "display-4xl-base",
+          "lost": null
+        },
+        {
+          "from": "4xl-display-light",
+          "to": "display-4xl-base",
+          "lost": "font-weight 400"
+        },
+        {
+          "from": "4xl-display-strong",
+          "to": "display-4xl-base",
+          "lost": "font-weight 700"
+        },
+        {
+          "from": "4xl-display-emphasis",
+          "to": "display-4xl-base",
+          "lost": "italic"
+        },
+        {
+          "from": "3xl-heading",
+          "to": "heading-3xl-base",
+          "lost": null
+        },
+        {
+          "from": "3xl-heading-light",
+          "to": "heading-3xl-base",
+          "lost": null
+        },
+        {
+          "from": "3xl-heading-strong",
+          "to": "heading-3xl-base",
+          "lost": null
+        },
+        {
+          "from": "3xl-heading-emphasis",
+          "to": "heading-3xl-base",
+          "lost": "italic"
+        },
+        {
+          "from": "2xl-heading",
+          "to": "heading-2xl-base",
+          "lost": null
+        },
+        {
+          "from": "2xl-heading-light",
+          "to": "heading-2xl-base",
+          "lost": null
+        },
+        {
+          "from": "2xl-heading-strong",
+          "to": "heading-2xl-base",
+          "lost": null
+        },
+        {
+          "from": "2xl-heading-emphasis",
+          "to": "heading-2xl-base",
+          "lost": "italic"
+        },
+        {
+          "from": "xl-heading",
+          "to": "heading-xl-base",
+          "lost": null
+        },
+        {
+          "from": "xl-heading-light",
+          "to": "heading-xl-base",
+          "lost": null
+        },
+        {
+          "from": "xl-heading-strong",
+          "to": "heading-xl-base",
+          "lost": null
+        },
+        {
+          "from": "xl-heading-emphasis",
+          "to": "heading-xl-base",
+          "lost": "italic"
+        },
+        {
+          "from": "l-strong",
+          "to": "body-lg-strong",
+          "lost": null
+        },
+        {
+          "from": "l-midi",
+          "to": "body-lg-accent",
+          "lost": null
+        },
+        {
+          "from": "l-body",
+          "to": "body-lg-base",
+          "lost": null
+        },
+        {
+          "from": "l-light",
+          "to": "body-lg-base",
+          "lost": "font-weight 300 (light)"
+        },
+        {
+          "from": "l-emphasis",
+          "to": "body-lg-base",
+          "lost": "italic"
+        },
+        {
+          "from": "m-strong",
+          "to": "body-md-strong",
+          "lost": null
+        },
+        {
+          "from": "m-midi",
+          "to": "body-md-accent",
+          "lost": null
+        },
+        {
+          "from": "m-body",
+          "to": "body-md-base",
+          "lost": null
+        },
+        {
+          "from": "m-light",
+          "to": "body-md-base",
+          "lost": "font-weight 300 (light)"
+        },
+        {
+          "from": "m-emphasis",
+          "to": "body-md-base",
+          "lost": "italic"
+        },
+        {
+          "from": "s-strong",
+          "to": "body-sm-strong",
+          "lost": null
+        },
+        {
+          "from": "s-midi",
+          "to": "body-sm-accent",
+          "lost": null
+        },
+        {
+          "from": "s-body",
+          "to": "body-sm-base",
+          "lost": null
+        },
+        {
+          "from": "s-light",
+          "to": "body-sm-base",
+          "lost": "font-weight 300 (light)"
+        },
+        {
+          "from": "s-emphasis",
+          "to": "body-sm-base",
+          "lost": "italic"
+        },
+        {
+          "from": "xs-strong",
+          "to": "body-xs-strong",
+          "lost": null
+        },
+        {
+          "from": "xs-midi",
+          "to": "body-xs-accent",
+          "lost": null
+        },
+        {
+          "from": "xs-body",
+          "to": "body-xs-base",
+          "lost": null
+        },
+        {
+          "from": "xs-light",
+          "to": "body-xs-base",
+          "lost": "font-weight 300 (light)"
+        },
+        {
+          "from": "xs-emphasis",
+          "to": "body-xs-base",
+          "lost": "italic"
+        },
+        {
+          "from": "2xs-strong",
+          "to": "body-2xs-base",
+          "lost": null
+        }
+      ]
+    }
+  },
+  "events": [
+    {
+      "component": "WppCanvasModal",
+      "kitComponent": "WppSidePanel",
+      "from": "wppSidePanelClose",
+      "to": "wppCanvasModalClose",
+      "propFrom": "onWppSidePanelClose",
+      "propTo": "onWppCanvasModalClose"
+    },
+    {
+      "component": "WppCanvasModal",
+      "kitComponent": "WppSidePanel",
+      "from": "wppSidePanelCloseComplete",
+      "to": "wppCanvasModalCloseComplete",
+      "propFrom": "onWppSidePanelCloseComplete",
+      "propTo": "onWppCanvasModalCloseComplete"
+    },
+    {
+      "component": "WppCanvasModal",
+      "kitComponent": "WppSidePanel",
+      "from": "wppSidePanelCloseStart",
+      "to": "wppCanvasModalCloseStart",
+      "propFrom": "onWppSidePanelCloseStart",
+      "propTo": "onWppCanvasModalCloseStart"
+    },
+    {
+      "component": "WppCanvasModal",
+      "kitComponent": "WppSidePanel",
+      "from": "wppSidePanelOpenComplete",
+      "to": "wppCanvasModalOpenComplete",
+      "propFrom": "onWppSidePanelOpenComplete",
+      "propTo": "onWppCanvasModalOpenComplete"
+    },
+    {
+      "component": "WppCanvasModal",
+      "kitComponent": "WppSidePanel",
+      "from": "wppSidePanelOpenStart",
+      "to": "wppCanvasModalOpenStart",
+      "propFrom": "onWppSidePanelOpenStart",
+      "propTo": "onWppCanvasModalOpenStart"
+    },
+    {
+      "component": "WppCanvasModal",
+      "kitComponent": "WppSidePanel",
+      "from": "wppSidePanelResize",
+      "to": "wppCanvasModalResize",
+      "propFrom": "onWppSidePanelResize",
+      "propTo": "onWppCanvasModalResize"
+    },
+    {
+      "component": "WppInput",
+      "kitComponent": "WppInput",
+      "from": "wppChangeExtra",
+      "to": null,
+      "propFrom": "onWppChangeExtra",
+      "propTo": null
+    }
+  ],
+  "types": [
+    {
+      "from": "ArtefactAction",
+      "to": "ArtifactCanvasAction",
+      "kind": "interface"
+    },
+    {
+      "from": "ArtefactAriaProps",
+      "to": "ArtifactCanvasAriaProps",
+      "kind": "type"
+    },
+    {
+      "from": "ArtefactLocales",
+      "to": "ArtifactCanvasLocales",
+      "kind": "interface"
+    },
+    {
+      "from": "ArtefactSize",
+      "to": "ArtifactCanvasSize",
+      "kind": "type"
+    },
+    {
+      "from": "AutocompleteChangeEventDetail",
+      "to": "SelectAutocompleteChangeEventDetail",
+      "kind": "type"
+    },
+    {
+      "from": "AutocompleteChangeReason",
+      "to": "SelectAutocompleteChangeReason",
+      "kind": "type"
+    },
+    {
+      "from": "AutocompleteDefaultOption",
+      "to": null,
+      "kind": "interface",
+      "note": "removed with WppLegacyAutocomplete"
+    },
+    {
+      "from": "AutocompleteExtendedOption",
+      "to": null,
+      "kind": "type",
+      "note": "removed with WppLegacyAutocomplete"
+    },
+    {
+      "from": "AutocompleteLabelConfig",
+      "to": null,
+      "kind": "type",
+      "note": "removed with WppLegacyAutocomplete"
+    },
+    {
+      "from": "AutocompleteLocales",
+      "to": "SelectAutocompleteLocales",
+      "kind": "interface"
+    },
+    {
+      "from": "AutocompleteOption",
+      "to": "SelectAutocompleteOption",
+      "kind": "type"
+    },
+    {
+      "from": "AutocompleteOptionId",
+      "to": null,
+      "kind": "type",
+      "note": "removed with WppLegacyAutocomplete"
+    },
+    {
+      "from": "AutocompleteOptionList",
+      "to": null,
+      "kind": "type",
+      "note": "removed with WppLegacyAutocomplete"
+    },
+    {
+      "from": "AutocompleteTypes",
+      "to": "SelectAutocompleteTypes",
+      "kind": "type"
+    },
+    {
+      "from": "BreadcrumbItemEventDetails",
+      "to": "BreadcrumbsItemEventDetails",
+      "kind": "interface"
+    },
+    {
+      "from": "BreadcrumbItemState",
+      "to": "BreadcrumbsItemState",
+      "kind": "interface"
+    },
+    {
+      "from": "BreadcrumbLocaleInterface",
+      "to": "BreadcrumbsLocaleInterface",
+      "kind": "interface"
+    },
+    {
+      "from": "ChatConversationMessageAction",
+      "to": "ChatMessageAction",
+      "kind": "interface"
+    },
+    {
+      "from": "ChatConversationMessageActionClickDetail",
+      "to": "ChatMessageActionClickDetail",
+      "kind": "interface"
+    },
+    {
+      "from": "ChatConversationMessageLocales",
+      "to": "ChatMessageLocales",
+      "kind": "interface"
+    },
+    {
+      "from": "ChatReferenceLines",
+      "to": "ChatQuoteLines",
+      "kind": "type"
+    },
+    {
+      "from": "ChatReferenceLocales",
+      "to": "ChatQuoteLocales",
+      "kind": "interface"
+    },
+    {
+      "from": "ChatReferenceType",
+      "to": "ChatQuoteType",
+      "kind": "type"
+    },
+    {
+      "from": "CounterChangeEventDetail",
+      "to": "InputCounterChangeEventDetail",
+      "kind": "interface"
+    },
+    {
+      "from": "CounterFormat",
+      "to": "InputCounterFormat",
+      "kind": "interface"
+    },
+    {
+      "from": "CounterLabelConfig",
+      "to": "InputCounterLabelConfig",
+      "kind": "type"
+    },
+    {
+      "from": "CounterLocales",
+      "to": "InputCounterLocales",
+      "kind": "interface"
+    },
+    {
+      "from": "DatePickerClearEventDetail",
+      "to": "InputDatePickerClearEventDetail",
+      "kind": "interface"
+    },
+    {
+      "from": "DatePickerEventDetail",
+      "to": "InputDatePickerEventDetail",
+      "kind": "interface"
+    },
+    {
+      "from": "DatepickerLabelConfig",
+      "to": "InputDatePickerLabelConfig",
+      "kind": "type"
+    },
+    {
+      "from": "DatePickerView",
+      "to": "InputDatePickerView",
+      "kind": "type"
+    },
+    {
+      "from": "ExpandableCardSectionChangeEventDetail",
+      "to": "CardExpandableSectionChangeEventDetail",
+      "kind": "interface"
+    },
+    {
+      "from": "FloatingButtonLocaleInterface",
+      "to": "FloatingActionButtonLocaleInterface",
+      "kind": "interface"
+    },
+    {
+      "from": "FocusArtefactAction",
+      "to": "ArtifactFocusAction",
+      "kind": "interface"
+    },
+    {
+      "from": "FocusArtefactActionClickDetail",
+      "to": "ArtifactFocusActionClickDetail",
+      "kind": "type"
+    },
+    {
+      "from": "FocusArtefactAriaProps",
+      "to": "ArtifactFocusAriaProps",
+      "kind": "type"
+    },
+    {
+      "from": "FocusArtefactLocales",
+      "to": "ArtifactFocusLocales",
+      "kind": "interface"
+    },
+    {
+      "from": "FocusArtefactMenuAction",
+      "to": "ArtifactFocusMenuAction",
+      "kind": "interface"
+    },
+    {
+      "from": "FocusArtefactResizeDetail",
+      "to": "ArtifactFocusResizeDetail",
+      "kind": "interface"
+    },
+    {
+      "from": "FocusArtefactVersion",
+      "to": "ArtifactFocusVersion",
+      "kind": "interface"
+    },
+    {
+      "from": "FocusArtefactWidth",
+      "to": "ArtifactFocusWidth",
+      "kind": "type"
+    },
+    {
+      "from": "From100to1000",
+      "to": null,
+      "kind": "type",
+      "note": "removed with Theme 1.0"
+    },
+    {
+      "from": "From1to10",
+      "to": null,
+      "kind": "type",
+      "note": "removed with Theme 1.0"
+    },
+    {
+      "from": "GetOptionIdHandler",
+      "to": null,
+      "kind": "type",
+      "note": "removed with WppLegacyAutocomplete"
+    },
+    {
+      "from": "GetOptionLabelHandler",
+      "to": null,
+      "kind": "type",
+      "note": "removed with WppLegacyAutocomplete"
+    },
+    {
+      "from": "LegacyAutocompleteChangeEventDetail",
+      "to": null,
+      "kind": "type",
+      "note": "removed with WppLegacyAutocomplete"
+    },
+    {
+      "from": "LegacyAutocompleteLocales",
+      "to": null,
+      "kind": "interface",
+      "note": "removed with WppLegacyAutocomplete"
+    },
+    {
+      "from": "LegacyAvatarChangeEventDetail",
+      "to": null,
+      "kind": "interface",
+      "note": "removed with WppLegacyAvatar"
+    },
+    {
+      "from": "LegacyStickyBarLocales",
+      "to": null,
+      "kind": "interface",
+      "note": "removed with WppLegacyStickyBar"
+    },
+    {
+      "from": "LegacyStickyBarVariants",
+      "to": null,
+      "kind": "type",
+      "note": "removed with WppLegacyStickyBar"
+    },
+    {
+      "from": "NavigationItemEventDetail",
+      "to": null,
+      "kind": "interface",
+      "note": "removed with WppTopbar"
+    },
+    {
+      "from": "NavigationState",
+      "to": null,
+      "kind": "interface",
+      "note": "removed with WppTopbar"
+    },
+    {
+      "from": "NavSidebarItemEventDetail",
+      "to": null,
+      "kind": "interface",
+      "note": "removed with WppNavSidebar"
+    },
+    {
+      "from": "RICHTEXT_UPLOAD_REQUEST_EVENT",
+      "to": "INPUT_RICH_TEXT_UPLOAD_REQUEST_EVENT",
+      "kind": "const"
+    },
+    {
+      "from": "RichtextChangeEventDetail",
+      "to": "TiptapChangeEventDetail",
+      "kind": "type"
+    },
+    {
+      "from": "RichtextLocales",
+      "to": "InputRichTextLocales",
+      "kind": "type"
+    },
+    {
+      "from": "RichtextSelectionChangeEventDetail",
+      "to": "TiptapSelectionChangeEventDetail",
+      "kind": "type"
+    },
+    {
+      "from": "RichtextUploadCallbackItem",
+      "to": "InputRichTextUploadCallbackItem",
+      "kind": "type"
+    },
+    {
+      "from": "RichtextUploadRequestEventDetail",
+      "to": "TiptapUploadRequestEventDetail",
+      "kind": "type"
+    },
+    {
+      "from": "RichtextUploadTypes",
+      "to": "InputRichTextUploadTypes",
+      "kind": "type"
+    },
+    {
+      "from": "richtextUploadTypes",
+      "to": "inputRichTextUploadTypes",
+      "kind": "const"
+    },
+    {
+      "from": "RichtextValue",
+      "to": "InputRichTextValue",
+      "kind": "type"
+    },
+    {
+      "from": "SearchChangeEventDetail",
+      "to": "InputSearchChangeEventDetail",
+      "kind": "type"
+    },
+    {
+      "from": "SearchChangeReason",
+      "to": "InputSearchChangeReason",
+      "kind": "type"
+    },
+    {
+      "from": "SearchDefaultOption",
+      "to": "InputSearchDefaultOption",
+      "kind": "interface"
+    },
+    {
+      "from": "SearchGetOptionIdHandler",
+      "to": "InputSearchGetOptionIdHandler",
+      "kind": "type"
+    },
+    {
+      "from": "SearchGetOptionLabelHandler",
+      "to": "InputSearchGetOptionLabelHandler",
+      "kind": "type"
+    },
+    {
+      "from": "SearchLabelConfig",
+      "to": "InputSearchLabelConfig",
+      "kind": "type"
+    },
+    {
+      "from": "SearchLocales",
+      "to": "InputSearchLocales",
+      "kind": "interface"
+    },
+    {
+      "from": "SearchOption",
+      "to": "InputSearchOption",
+      "kind": "type"
+    },
+    {
+      "from": "SearchOptionId",
+      "to": "InputSearchOptionId",
+      "kind": "type"
+    },
+    {
+      "from": "SearchOptionList",
+      "to": "InputSearchOptionList",
+      "kind": "type"
+    },
+    {
+      "from": "SidePanelActionsConfig",
+      "to": "CanvasModalActionsConfig",
+      "kind": "type"
+    },
+    {
+      "from": "SidePanelAriaProps",
+      "to": "CanvasModalAriaProps",
+      "kind": "type"
+    },
+    {
+      "from": "SidePanelCloseDetails",
+      "to": "CanvasModalCloseDetails",
+      "kind": "interface"
+    },
+    {
+      "from": "SidePanelCloseReason",
+      "to": "CanvasModalCloseReason",
+      "kind": "enum"
+    },
+    {
+      "from": "SidePanelLocalesType",
+      "to": "CanvasModalLocalesType",
+      "kind": "type"
+    },
+    {
+      "from": "SidePanelResizeDetails",
+      "to": "CanvasModalResizeDetails",
+      "kind": "interface"
+    },
+    {
+      "from": "StickyBarButtonItem",
+      "to": "TopNavStickyButtonItem",
+      "kind": "interface"
+    },
+    {
+      "from": "StickyBarLocales",
+      "to": "TopNavStickyLocales",
+      "kind": "interface"
+    },
+    {
+      "from": "StickyBarTabItem",
+      "to": "TopNavStickyTabItem",
+      "kind": "interface"
+    },
+    {
+      "from": "StickyBarVariants",
+      "to": "TopNavStickyVariants",
+      "kind": "type"
+    },
+    {
+      "from": "TextareaInputChangeEventDetail",
+      "to": "InputTextAreaChangeEventDetail",
+      "kind": "type"
+    },
+    {
+      "from": "TextareaInputLocales",
+      "to": "InputTextAreaLocales",
+      "kind": "interface"
+    },
+    {
+      "from": "TextareaInputValue",
+      "to": "InputTextAreaValue",
+      "kind": "type"
+    },
+    {
+      "from": "TextareaLabelConfig",
+      "to": "InputTextAreaLabelConfig",
+      "kind": "type"
+    },
+    {
+      "from": "ThemeBorder",
+      "to": null,
+      "kind": "type",
+      "note": "removed with Theme 1.0"
+    },
+    {
+      "from": "ThemeCatDataviz",
+      "to": null,
+      "kind": "type",
+      "note": "removed with Theme 1.0"
+    },
+    {
+      "from": "ThemeColor",
+      "to": null,
+      "kind": "type",
+      "note": "removed with Theme 1.0"
+    },
+    {
+      "from": "ThemeColorDataviz",
+      "to": null,
+      "kind": "type",
+      "note": "removed with Theme 1.0"
+    },
+    {
+      "from": "ThemeColorState",
+      "to": null,
+      "kind": "type",
+      "note": "removed with Theme 1.0"
+    },
+    {
+      "from": "ThemeFont",
+      "to": null,
+      "kind": "type",
+      "note": "removed with Theme 1.0"
+    },
+    {
+      "from": "ThemeIcon",
+      "to": null,
+      "kind": "type",
+      "note": "removed with Theme 1.0"
+    },
+    {
+      "from": "ThemeOverlay",
+      "to": null,
+      "kind": "type",
+      "note": "removed with Theme 1.0"
+    },
+    {
+      "from": "ThemeSeqDataviz",
+      "to": null,
+      "kind": "type",
+      "note": "removed with Theme 1.0"
+    },
+    {
+      "from": "ThemeSurface",
+      "to": null,
+      "kind": "type",
+      "note": "removed with Theme 1.0"
+    },
+    {
+      "from": "ThemeText",
+      "to": null,
+      "kind": "type",
+      "note": "removed with Theme 1.0"
+    },
+    {
+      "from": "ThemeTypography",
+      "to": null,
+      "kind": "type",
+      "note": "removed with Theme 1.0"
+    },
+    {
+      "from": "ThemeTypography2XL",
+      "to": null,
+      "kind": "type",
+      "note": "removed with Theme 1.0"
+    },
+    {
+      "from": "ThemeTypography2XS",
+      "to": null,
+      "kind": "type",
+      "note": "removed with Theme 1.0"
+    },
+    {
+      "from": "ThemeTypography3XL",
+      "to": null,
+      "kind": "type",
+      "note": "removed with Theme 1.0"
+    },
+    {
+      "from": "ThemeTypography4XL",
+      "to": null,
+      "kind": "type",
+      "note": "removed with Theme 1.0"
+    },
+    {
+      "from": "ThemeTypography5XL",
+      "to": null,
+      "kind": "type",
+      "note": "removed with Theme 1.0"
+    },
+    {
+      "from": "ThemeTypography6XL",
+      "to": null,
+      "kind": "type",
+      "note": "removed with Theme 1.0"
+    },
+    {
+      "from": "ThemeTypography7XL",
+      "to": null,
+      "kind": "type",
+      "note": "removed with Theme 1.0"
+    },
+    {
+      "from": "ThemeTypography8XL",
+      "to": null,
+      "kind": "type",
+      "note": "removed with Theme 1.0"
+    },
+    {
+      "from": "ThemeTypography9XL",
+      "to": null,
+      "kind": "type",
+      "note": "removed with Theme 1.0"
+    },
+    {
+      "from": "ThemeTypographyL",
+      "to": null,
+      "kind": "type",
+      "note": "removed with Theme 1.0"
+    },
+    {
+      "from": "ThemeTypographyM",
+      "to": null,
+      "kind": "type",
+      "note": "removed with Theme 1.0"
+    },
+    {
+      "from": "ThemeTypographyS",
+      "to": null,
+      "kind": "type",
+      "note": "removed with Theme 1.0"
+    },
+    {
+      "from": "ThemeTypographyStyles",
+      "to": null,
+      "kind": "type",
+      "note": "removed with Theme 1.0"
+    },
+    {
+      "from": "ThemeTypographyXL",
+      "to": null,
+      "kind": "type",
+      "note": "removed with Theme 1.0"
+    },
+    {
+      "from": "ThemeTypographyXS",
+      "to": null,
+      "kind": "type",
+      "note": "removed with Theme 1.0"
+    },
+    {
+      "from": "TimePickerChangeEventDetails",
+      "to": "InputTimePickerChangeEventDetails",
+      "kind": "interface"
+    },
+    {
+      "from": "TimePickerLocaleTypes",
+      "to": "InputTimePickerLocaleTypes",
+      "kind": "interface"
+    },
+    {
+      "from": "TopbarChangeEventDetail",
+      "to": null,
+      "kind": "type",
+      "note": "removed with WppTopbar"
+    },
+    {
+      "from": "WppArtefact",
+      "to": "WppArtifactCanvas",
+      "kind": "const"
+    },
+    {
+      "from": "WppArtefactCustomEvent",
+      "to": "WppArtifactCanvasCustomEvent",
+      "kind": "interface"
+    },
+    {
+      "from": "WppAutocomplete",
+      "to": "WppSelectAutocomplete",
+      "kind": "const"
+    },
+    {
+      "from": "WppAutocompleteCustomEvent",
+      "to": "WppSelectAutocompleteCustomEvent",
+      "kind": "interface"
+    },
+    {
+      "from": "WppBreadcrumb",
+      "to": "WppBreadcrumbs",
+      "kind": "const"
+    },
+    {
+      "from": "WppBreadcrumbAriaProps",
+      "to": "WppBreadcrumbsAriaProps",
+      "kind": "type"
+    },
+    {
+      "from": "WppBreadcrumbCustomEvent",
+      "to": "WppBreadcrumbsCustomEvent",
+      "kind": "interface"
+    },
+    {
+      "from": "WppButton",
+      "to": "WppRegularButton",
+      "kind": "const"
+    },
+    {
+      "from": "WppButtonCustomEvent",
+      "to": "WppRegularButtonCustomEvent",
+      "kind": "interface"
+    },
+    {
+      "from": "WppChatConversation",
+      "to": "WppChat",
+      "kind": "const"
+    },
+    {
+      "from": "WppChatConversationCustomEvent",
+      "to": "WppChatCustomEvent",
+      "kind": "interface"
+    },
+    {
+      "from": "WppChatConversationMessage",
+      "to": "WppChatMessage",
+      "kind": "const"
+    },
+    {
+      "from": "WppChatConversationMessageCustomEvent",
+      "to": "WppChatMessageCustomEvent",
+      "kind": "interface"
+    },
+    {
+      "from": "WppChatReference",
+      "to": "WppChatQuote",
+      "kind": "const"
+    },
+    {
+      "from": "WppChatReferenceCustomEvent",
+      "to": "WppChatQuoteCustomEvent",
+      "kind": "interface"
+    },
+    {
+      "from": "WppChatThinking",
+      "to": "WppChatStatus",
+      "kind": "const"
+    },
+    {
+      "from": "WppCounter",
+      "to": "WppInputCounter",
+      "kind": "const"
+    },
+    {
+      "from": "WppCounterCustomEvent",
+      "to": "WppInputCounterCustomEvent",
+      "kind": "interface"
+    },
+    {
+      "from": "WppDatepicker",
+      "to": "WppInputDatePicker",
+      "kind": "const"
+    },
+    {
+      "from": "WppDatepickerCustomEvent",
+      "to": "WppInputDatePickerCustomEvent",
+      "kind": "interface"
+    },
+    {
+      "from": "WppExpandableCard",
+      "to": "WppCardExpandable",
+      "kind": "const"
+    },
+    {
+      "from": "WppExpandableCardCustomEvent",
+      "to": "WppCardExpandableCustomEvent",
+      "kind": "interface"
+    },
+    {
+      "from": "WppFloatingButton",
+      "to": "WppFloatingActionButton",
+      "kind": "const"
+    },
+    {
+      "from": "WppFocusArtefact",
+      "to": "WppArtifactFocus",
+      "kind": "const"
+    },
+    {
+      "from": "WppFocusArtefactCustomEvent",
+      "to": "WppArtifactFocusCustomEvent",
+      "kind": "interface"
+    },
+    {
+      "from": "WppLegacyAutocomplete",
+      "to": null,
+      "kind": "const",
+      "note": "removed with WppLegacyAutocomplete"
+    },
+    {
+      "from": "WppLegacyAutocompleteCustomEvent",
+      "to": null,
+      "kind": "interface",
+      "note": "removed with WppLegacyAutocomplete"
+    },
+    {
+      "from": "WppLegacyAvatar",
+      "to": null,
+      "kind": "const",
+      "note": "removed with WppLegacyAvatar"
+    },
+    {
+      "from": "WppLegacyAvatarCustomEvent",
+      "to": null,
+      "kind": "interface",
+      "note": "removed with WppLegacyAvatar"
+    },
+    {
+      "from": "WppLegacyCounter",
+      "to": null,
+      "kind": "const",
+      "note": "removed with WppLegacyCounter"
+    },
+    {
+      "from": "WppLegacyCounterCustomEvent",
+      "to": null,
+      "kind": "interface",
+      "note": "removed with WppLegacyCounter"
+    },
+    {
+      "from": "WppLegacyStickyBar",
+      "to": null,
+      "kind": "const",
+      "note": "removed with WppLegacyStickyBar"
+    },
+    {
+      "from": "WppLegacyStickyBarCustomEvent",
+      "to": null,
+      "kind": "interface",
+      "note": "removed with WppLegacyStickyBar"
+    },
+    {
+      "from": "WppLegacyTopbar",
+      "to": null,
+      "kind": "const",
+      "note": "removed with WppLegacyTopbar"
+    },
+    {
+      "from": "WppLegacyTopbarCustomEvent",
+      "to": null,
+      "kind": "interface",
+      "note": "removed with WppLegacyTopbar"
+    },
+    {
+      "from": "WppLegacyTopbarItem",
+      "to": null,
+      "kind": "const",
+      "note": "removed with WppLegacyTopbarItem"
+    },
+    {
+      "from": "WppLegacyTopbarItemCustomEvent",
+      "to": null,
+      "kind": "interface",
+      "note": "removed with WppLegacyTopbarItem"
+    },
+    {
+      "from": "WppLegend",
+      "to": "WppDataVizLegend",
+      "kind": "const"
+    },
+    {
+      "from": "WppMenuContext",
+      "to": "WppDropdownMenu",
+      "kind": "const"
+    },
+    {
+      "from": "WppMenuContextCustomEvent",
+      "to": "WppDropdownMenuCustomEvent",
+      "kind": "interface"
+    },
+    {
+      "from": "WppNavigationItem",
+      "to": null,
+      "kind": "const",
+      "note": "removed with WppNavigationItem"
+    },
+    {
+      "from": "WppNavigationItemCustomEvent",
+      "to": null,
+      "kind": "interface",
+      "note": "removed with WppNavigationItem"
+    },
+    {
+      "from": "WppNavSidebar",
+      "to": null,
+      "kind": "const",
+      "note": "removed with WppNavSidebar"
+    },
+    {
+      "from": "WppNavSidebarCustomEvent",
+      "to": null,
+      "kind": "interface",
+      "note": "removed with WppNavSidebar"
+    },
+    {
+      "from": "WppNavSidebarItem",
+      "to": null,
+      "kind": "const",
+      "note": "removed with WppNavSidebarItem"
+    },
+    {
+      "from": "WppNavSidebarItemCustomEvent",
+      "to": null,
+      "kind": "interface",
+      "note": "removed with WppNavSidebarItem"
+    },
+    {
+      "from": "WppOverlay",
+      "to": "WppBackdrop",
+      "kind": "const"
+    },
+    {
+      "from": "WppOverlayCustomEvent",
+      "to": "WppBackdropCustomEvent",
+      "kind": "interface"
+    },
+    {
+      "from": "WppRichtext",
+      "to": "WppInputRichText",
+      "kind": "const"
+    },
+    {
+      "from": "WppRichtextCommonStyles",
+      "to": "WppInputRichTextCommonStyles",
+      "kind": "const"
+    },
+    {
+      "from": "WppRichtextCustomEvent",
+      "to": "WppInputRichTextCustomEvent",
+      "kind": "interface"
+    },
+    {
+      "from": "WppRichtextHtml",
+      "to": "WppInputRichTextHtml",
+      "kind": "const"
+    },
+    {
+      "from": "WppRichtextIconLoader",
+      "to": "WppInputRichTextIconLoader",
+      "kind": "const"
+    },
+    {
+      "from": "WppRichtextMarkdown",
+      "to": "WppInputRichTextMarkdown",
+      "kind": "const"
+    },
+    {
+      "from": "WppRichtextView",
+      "to": "WppInputRichTextView",
+      "kind": "const"
+    },
+    {
+      "from": "WppSearch",
+      "to": "WppInputSearch",
+      "kind": "const"
+    },
+    {
+      "from": "WppSearchCustomEvent",
+      "to": "WppInputSearchCustomEvent",
+      "kind": "interface"
+    },
+    {
+      "from": "WppSidePanel",
+      "to": "WppCanvasModal",
+      "kind": "const"
+    },
+    {
+      "from": "WppSidePanelCustomEvent",
+      "to": "WppCanvasModalCustomEvent",
+      "kind": "interface"
+    },
+    {
+      "from": "WppStickyBar",
+      "to": "WppTopNavSticky",
+      "kind": "const"
+    },
+    {
+      "from": "WppStickyBarCustomEvent",
+      "to": "WppTopNavStickyCustomEvent",
+      "kind": "interface"
+    },
+    {
+      "from": "WppTextareaInput",
+      "to": "WppInputTextArea",
+      "kind": "const"
+    },
+    {
+      "from": "WppTextareaInputCustomEvent",
+      "to": "WppInputTextAreaCustomEvent",
+      "kind": "interface"
+    },
+    {
+      "from": "WppTimePicker",
+      "to": "WppInputTimePicker",
+      "kind": "const"
+    },
+    {
+      "from": "WppTimePickerCustomEvent",
+      "to": "WppInputTimePickerCustomEvent",
+      "kind": "interface"
+    },
+    {
+      "from": "WppTopbar",
+      "to": null,
+      "kind": "const",
+      "note": "removed with WppTopbar"
+    },
+    {
+      "from": "WppTopbarCustomEvent",
+      "to": null,
+      "kind": "interface",
+      "note": "removed with WppTopbar"
+    },
+    {
+      "from": "WppTopbarItem",
+      "to": null,
+      "kind": "const",
+      "note": "removed with WppTopbarItem"
+    },
+    {
+      "from": "WppTopbarItemCustomEvent",
+      "to": null,
+      "kind": "interface",
+      "note": "removed with WppTopbarItem"
+    },
+    {
+      "from": "AvatarConfig",
+      "to": null,
+      "kind": "interface",
+      "note": "removed with WppChat's deprecated avatar props"
+    },
+    {
+      "from": "PillSize",
+      "to": null,
+      "kind": "type",
+      "note": "removed with WppPill's deprecated size"
+    },
+    {
+      "from": "WppChangeExtraEventDetail",
+      "to": null,
+      "kind": "interface",
+      "note": "removed with WppInput's deprecated wppChangeExtra event"
+    },
+    {
+      "from": "MaskitoNumberParams",
+      "to": null,
+      "kind": "type",
+      "note": "Maskito's own type, which the kit re-exported from dist/types/components; import it from `@maskito/kit`"
+    }
+  ],
+  "typeMembers": [
+    {
+      "type": "ChatInputConfig",
+      "from": "charactersLimit",
+      "to": null
+    },
+    {
+      "type": "ChatInputConfig",
+      "from": "models",
+      "to": "modelOptions"
+    },
+    {
+      "type": "ChatInputConfig",
+      "from": "selectedModel",
+      "to": "model"
+    },
+    {
+      "type": "ChatMessage",
+      "from": "menuContextListItems",
+      "to": null
+    },
+    {
+      "type": "ActionButtonDataConfig",
+      "from": "text",
+      "to": null
+    },
+    {
+      "type": "ChatInputConfig",
+      "from": "enableAttach",
+      "to": null
+    },
+    {
+      "type": "ChatInputConfig",
+      "from": "placeholder",
+      "to": null
+    },
+    {
+      "type": "ChatInputConfig",
+      "from": "textareaAriaLabel",
+      "to": null
+    },
+    {
+      "type": "ChatInputConfig",
+      "from": "textareaId",
+      "to": null
+    },
+    {
+      "type": "ChatInputConfig",
+      "from": "textareaName",
+      "to": null
+    },
+    {
+      "type": "ChatInputConfig",
+      "from": "withSelect",
+      "to": null
+    },
+    {
+      "type": "ChatMessage",
+      "from": "sourcesActionConfig",
+      "to": null
+    },
+    {
+      "type": "ChatNodeLocales",
+      "from": "likeMessageAction",
+      "to": null
+    },
+    {
+      "type": "ChatNodeLocales",
+      "from": "dislikeMessageAction",
+      "to": null
+    },
+    {
+      "type": "ChatNodeLocales",
+      "from": "regenerateMessageAction",
+      "to": null
+    },
+    {
+      "type": "ChatNodeModel",
+      "from": "icon",
+      "to": null
+    },
+    {
+      "type": "FileItemType / FileMetaData",
+      "from": "isLoading",
+      "to": null
+    },
+    {
+      "type": "TiptapRange",
+      "from": "index",
+      "to": null
+    },
+    {
+      "type": "TiptapRange",
+      "from": "length",
+      "to": null
+    },
+    {
+      "type": "VideoPlayerLocales",
+      "from": "playButtonAriaLabel",
+      "to": null
+    },
+    {
+      "type": "VideoPlayerLocales",
+      "from": "captionButtonAriaLabel",
+      "to": null
+    },
+    {
+      "type": "VideoPlayerLocales",
+      "from": "volumeButtonAriaLabel",
+      "to": null
+    },
+    {
+      "type": "VideoPlayerLocales",
+      "from": "fullscreenButtonAriaLabel",
+      "to": null
+    },
+    {
+      "type": "VideoPlayerLocales",
+      "from": "videoProgressAriaLabel",
+      "to": null
+    },
+    {
+      "type": "VideoPlayerLocales",
+      "from": "videoCaptionsAriaLabel",
+      "to": null
+    }
+  ],
+  "constants": [
+    {
+      "from": "Z_INDEX.DATE_PICKER",
+      "to": "Z_INDEX.INPUT_DATE_PICKER",
+      "exportedFromEntry": true,
+      "module": "Z_INDEX"
+    },
+    {
+      "from": "Z_INDEX.TIME_PICKER",
+      "to": "Z_INDEX.INPUT_TIME_PICKER",
+      "exportedFromEntry": true,
+      "module": "Z_INDEX"
+    },
+    {
+      "from": "Z_INDEX.OVERLAY",
+      "to": "Z_INDEX.BACKDROP",
+      "exportedFromEntry": true,
+      "module": "Z_INDEX"
+    },
+    {
+      "from": "Z_INDEX.STICKY_BAR",
+      "to": "Z_INDEX.TOP_NAV_STICKY",
+      "exportedFromEntry": true,
+      "module": "Z_INDEX"
+    },
+    {
+      "from": "Z_INDEX.NAV_SIDEBAR",
+      "to": null,
+      "exportedFromEntry": true,
+      "module": "Z_INDEX"
+    },
+    {
+      "from": "Z_INDEX.TOPBAR",
+      "to": null,
+      "exportedFromEntry": true,
+      "module": "Z_INDEX"
+    },
+    {
+      "from": "Z_INDEX.TOPBAR_MENU",
+      "to": null,
+      "exportedFromEntry": true,
+      "module": "Z_INDEX"
+    },
+    {
+      "from": "RICHTEXT_UPLOAD_REQUEST_EVENT",
+      "to": "INPUT_RICH_TEXT_UPLOAD_REQUEST_EVENT",
+      "exportedFromEntry": true,
+      "module": "entry"
+    },
+    {
+      "from": "richtextUploadTypes",
+      "to": "inputRichTextUploadTypes",
+      "exportedFromEntry": true,
+      "module": "entry"
+    },
+    {
+      "from": "MAXIMUM_ARTEFACT_HEIGHT",
+      "to": "MAXIMUM_ARTIFACT_CANVAS_HEIGHT",
+      "exportedFromEntry": false,
+      "module": "lib/components/WppArtifactCanvas/consts",
+      "component": "WppArtifactCanvas"
+    },
+    {
+      "from": "DEFAULT_THEME_SECTIONS",
+      "to": null,
+      "exportedFromEntry": false,
+      "module": "lib/components/WppColorPicker/consts",
+      "component": "WppColorPicker"
+    },
+    {
+      "from": "THEME_VARIABLES",
+      "to": null,
+      "exportedFromEntry": false,
+      "module": "lib/components/WppColorPicker/consts",
+      "component": "WppColorPicker"
+    },
+    {
+      "from": "RICHTEXT_UPLOAD_REQUEST_EVENT",
+      "to": "INPUT_RICH_TEXT_UPLOAD_REQUEST_EVENT",
+      "exportedFromEntry": false,
+      "module": "lib/components/WppInputRichText/consts",
+      "component": "WppInputRichText"
+    },
+    {
+      "from": "richtextUploadTypes",
+      "to": "inputRichTextUploadTypes",
+      "exportedFromEntry": false,
+      "module": "lib/components/WppInputRichText/consts",
+      "component": "WppInputRichText"
+    },
+    {
+      "from": "SIDE_PANEL_KEYBOARD_STEP",
+      "to": "CANVAS_MODAL_KEYBOARD_STEP",
+      "exportedFromEntry": false,
+      "module": "lib/components/WppCanvasModal/consts",
+      "component": "WppCanvasModal"
+    },
+    {
+      "from": "SIDE_PANEL_MAX_WIDTH",
+      "to": "CANVAS_MODAL_MAX_WIDTH",
+      "exportedFromEntry": false,
+      "module": "lib/components/WppCanvasModal/consts",
+      "component": "WppCanvasModal"
+    },
+    {
+      "from": "SIDE_PANEL_MIN_WIDTH",
+      "to": "CANVAS_MODAL_MIN_WIDTH",
+      "exportedFromEntry": false,
+      "module": "lib/components/WppCanvasModal/consts",
+      "component": "WppCanvasModal"
+    },
+    {
+      "from": "SidePanelCloseReason",
+      "to": "CanvasModalCloseReason",
+      "exportedFromEntry": false,
+      "module": "lib/components/WppCanvasModal/consts",
+      "component": "WppCanvasModal"
+    },
+    {
+      "from": "TIME_PICKER_LOCALES_DEFAULTS",
+      "to": "INPUT_TIME_PICKER_LOCALES_DEFAULTS",
+      "exportedFromEntry": false,
+      "module": "lib/components/WppInputTimePicker/consts",
+      "component": "WppInputTimePicker"
+    }
+  ],
+  "classes": [
+    {
+      "from": "wpp-artefact",
+      "to": "wpp-artifact-canvas",
+      "where": "root class of WppArtifactCanvas"
+    },
+    {
+      "from": "wpp-autocomplete",
+      "to": "wpp-select-autocomplete",
+      "where": "root class of WppSelectAutocomplete"
+    },
+    {
+      "from": "wpp-breadcrumb",
+      "to": "wpp-breadcrumbs",
+      "where": "root class of WppBreadcrumbs"
+    },
+    {
+      "from": "wpp-button",
+      "to": "wpp-regular-button",
+      "where": "root class of WppRegularButton"
+    },
+    {
+      "from": "wpp-chat-conversation",
+      "to": "wpp-chat",
+      "where": "root class of WppChat"
+    },
+    {
+      "from": "wpp-chat-conversation-message",
+      "to": "wpp-chat-message",
+      "where": "root class of WppChatMessage"
+    },
+    {
+      "from": "wpp-chat-reference",
+      "to": "wpp-chat-quote",
+      "where": "root class of WppChatQuote"
+    },
+    {
+      "from": "wpp-chat-thinking",
+      "to": "wpp-chat-status",
+      "where": "root class of WppChatStatus"
+    },
+    {
+      "from": "wpp-counter",
+      "to": "wpp-input-counter",
+      "where": "root class of WppInputCounter"
+    },
+    {
+      "from": "wpp-datepicker",
+      "to": "wpp-input-date-picker",
+      "where": "root class of WppInputDatePicker"
+    },
+    {
+      "from": "wpp-expandable-card",
+      "to": "wpp-card-expandable",
+      "where": "root class of WppCardExpandable"
+    },
+    {
+      "from": "wpp-floating-button",
+      "to": "wpp-floating-action-button",
+      "where": "root class of WppFloatingActionButton"
+    },
+    {
+      "from": "wpp-focus-artefact",
+      "to": "wpp-artifact-focus",
+      "where": "root class of WppArtifactFocus"
+    },
+    {
+      "from": "wpp-legend",
+      "to": "wpp-data-viz-legend",
+      "where": "root class of WppDataVizLegend"
+    },
+    {
+      "from": "wpp-menu-context",
+      "to": "wpp-dropdown-menu",
+      "where": "root class of WppDropdownMenu"
+    },
+    {
+      "from": "wpp-overlay",
+      "to": "wpp-backdrop",
+      "where": "root class of WppBackdrop"
+    },
+    {
+      "from": "wpp-richtext",
+      "to": "wpp-input-rich-text",
+      "where": "root class of WppInputRichText"
+    },
+    {
+      "from": "wpp-richtext-common-styles",
+      "to": "wpp-input-rich-text-common-styles",
+      "where": "root class of WppInputRichTextCommonStyles"
+    },
+    {
+      "from": "wpp-richtext-html",
+      "to": "wpp-input-rich-text-html",
+      "where": "root class of WppInputRichTextHtml"
+    },
+    {
+      "from": "wpp-richtext-icon-loader",
+      "to": "wpp-input-rich-text-icon-loader",
+      "where": "root class of WppInputRichTextIconLoader"
+    },
+    {
+      "from": "wpp-richtext-markdown",
+      "to": "wpp-input-rich-text-markdown",
+      "where": "root class of WppInputRichTextMarkdown"
+    },
+    {
+      "from": "wpp-richtext-view",
+      "to": "wpp-input-rich-text-view",
+      "where": "root class of WppInputRichTextView"
+    },
+    {
+      "from": "wpp-search",
+      "to": "wpp-input-search",
+      "where": "root class of WppInputSearch"
+    },
+    {
+      "from": "wpp-side-panel",
+      "to": "wpp-canvas-modal",
+      "where": "root class of WppCanvasModal"
+    },
+    {
+      "from": "wpp-sticky-bar",
+      "to": "wpp-top-nav-sticky",
+      "where": "root class of WppTopNavSticky"
+    },
+    {
+      "from": "wpp-textarea-input",
+      "to": "wpp-input-text-area",
+      "where": "root class of WppInputTextArea"
+    },
+    {
+      "from": "wpp-time-picker",
+      "to": "wpp-input-time-picker",
+      "where": "root class of WppInputTimePicker"
+    },
+    {
+      "from": "wpp-side-panel-wrapper",
+      "to": "wpp-canvas-modal-wrapper",
+      "where": "WppCanvasModal root (second class)"
+    },
+    {
+      "from": "wpp-menu-context-wrapper",
+      "to": "wpp-dropdown-menu-wrapper",
+      "where": "WppDropdownMenu"
+    },
+    {
+      "from": "wpp-selected-handle",
+      "to": null,
+      "where": "WppHandle: `isSelected` removed"
+    },
+    {
+      "from": "wpp-loading-handle",
+      "to": null,
+      "where": "WppHandle: `isLoading` removed"
+    }
+  ],
+  "testIds": [
+    {
+      "from": "wpp-side-panel-resize-handle",
+      "to": "wpp-canvas-modal-resize-handle",
+      "where": "WppCanvasModal resize handle"
+    }
+  ],
+  "cssVariables": [
+    {
+      "from": "--wpp-menu-context-bg-color",
+      "to": "--wpp-dropdown-menu-bg-color",
+      "note": "read by `global.css` for `WppDropdownMenu` lists"
+    },
+    {
+      "from": "--wpp-menu-context-list-border-radius",
+      "to": "--wpp-dropdown-menu-list-border-radius",
+      "note": "read by `global.css` for `WppDropdownMenu` lists"
+    },
+    {
+      "from": "--wpp-menu-context-list-box-shadow",
+      "to": "--wpp-dropdown-menu-list-box-shadow",
+      "note": "read by `global.css` for `WppDropdownMenu` lists"
+    },
+    {
+      "from": "--wpp-menu-context-list-box-width",
+      "to": "--wpp-dropdown-menu-list-box-width",
+      "note": "read by `global.css` for `WppDropdownMenu` lists"
+    },
+    {
+      "from": "--wpp-menu-context-list-max-height",
+      "to": "--wpp-dropdown-menu-list-max-height",
+      "note": "read by `global.css` for `WppDropdownMenu` lists"
+    },
+    {
+      "from": "--wpp-menu-context-list-padding",
+      "to": "--wpp-dropdown-menu-list-padding",
+      "note": "read by `global.css` for `WppDropdownMenu` lists"
+    },
+    {
+      "from": "--wpp-topbar-menu-list-max-height",
+      "to": null,
+      "note": "went with `WppTopbar`"
+    },
+    {
+      "from": "Theme 1.0 tokens (`--wpp-grey-color-*`, `--wpp-primary-color-*`, `--wpp-brand-color*`, `--wpp-typography-<1.0 type>-*`, `--wpp-overlay-bg-color` …)",
+      "to": null,
+      "note": "not declared or read; move to Theme 2.0 tokens by hand (§3)"
+    },
+    {
+      "from": "per-component settings (`--wpp-button-*`, `--wpp-spinner-padding-*`, `--wpp-inline-message-*`, `--wpp-tree-item-width` …)",
+      "to": null,
+      "note": "not read (§3); `--wpp-list-item-width` and the `--wpp-grid-*` settings still are"
+    },
+    {
+      "from": "--custom-menu-context-width",
+      "to": "--custom-dropdown-menu-width",
+      "note": "set on the list by `WppDropdownMenu` from its list width; read by `global.css`"
+    }
+  ],
+  "kept": [
+    "wppSearchChange and wppSearchValueChange (events of WppInputSearch, WppSelectAutocomplete and WppPopover): their props stay onWppSearchChange / onWppSearchValueChange.",
+    "Global popup classes wpp-datepicker-portal (WppInputDatePicker's calendar) and wpp-time-picker-portal (WppInputTimePicker's dropdown).",
+    "WppInputTimePicker's locale key timePickerLabel.",
+    "WppPillGroup (not PillsGroup), WppToast and WppToastContainer.",
+    "message on WppInlineMessage, WppToast and WppChatAlert, every event detail's message field, the InlineMessage type and the INLINE_MESSAGE_TYPES constant.",
+    "InputMessageTypes and MessageTypes (the types of helperTextType and of messages).",
+    "WppSideModal's wpp-overlay-hidden class and the withTransparentOverlay prop of WppModal and WppFullScreenModal (they still say \"overlay\" though WppOverlay is now WppBackdrop).",
+    "The size classes on roots: wpp-size-s, wpp-size-m, wpp-size-l (for sm, md, lg) where the kit had them.",
+    "ChatInputSelectedModel, ChatInputModel, ChatNodeSelectedModel, ChatNodeModel and the other model types (only the props were renamed); WppMediaViewer's models.",
+    "TiptapRichtextLocales, TiptapChangeEventDetail, TiptapSelectionChangeEventDetail, TiptapUploadRequestEventDetail, tiptapUploadTypes, TIPTAP_UPLOAD_REQUEST_EVENT, tiptapFormats, tiptapSources (Tiptap-named rich-text types and constants).",
+    "The .characters-limit class inside WppInputRichText.",
+    "Z_INDEX.AUTOCOMPLETE, Z_INDEX.SEARCH, Z_INDEX.CONTEXT_MENU, Z_INDEX.SIDE_MODAL, Z_INDEX.MENU_LIST, Z_INDEX.POPOVER, Z_INDEX.COLOR_PICKER.",
+    "WppBasicNode's and WppChatNode's settings action detail icon: 'wpp-icon-gear' (the button draws Figma's Tune icon).",
+    "isDarkTheme props (no effect), TypographyType (now an alias of TypographyStyle)."
+  ],
+  "noEffectProps": [
+    {
+      "component": "WppInputDatePicker",
+      "prop": "appendToListWrapper",
+      "note": "the calendar always opens on the page's highest container (#root, #app or body)"
+    },
+    {
+      "component": "WppInputRichText",
+      "prop": "bounds",
+      "note": "not read"
+    },
+    {
+      "component": "WppInputRichText",
+      "prop": "scrollingContainer",
+      "note": "not read"
+    },
+    {
+      "component": "WppInputRichText",
+      "prop": "strict",
+      "note": "not read"
+    },
+    {
+      "component": "WppInputRichTextView",
+      "prop": "modules",
+      "note": "not read by the view"
+    },
+    {
+      "component": "WppInputRichTextView",
+      "prop": "name",
+      "note": "not read: the view has no form value"
+    },
+    {
+      "component": "WppInputRichTextView",
+      "prop": "strict",
+      "note": "not read by the view"
+    },
+    {
+      "component": "WppInputTextArea",
+      "prop": "size",
+      "note": "sm and md draw the same field"
+    },
+    {
+      "component": "WppLabel",
+      "prop": "description",
+      "note": "not read: the tooltip shows config.description"
+    },
+    {
+      "component": "WppRadio",
+      "prop": "size",
+      "note": "sm and md draw the same 20 px circle, as the kit's"
+    },
+    {
+      "component": "WppRegularButton",
+      "prop": "formAction",
+      "note": "the form's own action applies"
+    },
+    {
+      "component": "WppRegularButton",
+      "prop": "formEncType",
+      "note": "the form's own enctype applies"
+    },
+    {
+      "component": "WppRegularButton",
+      "prop": "formMethod",
+      "note": "the form's own method applies"
+    },
+    {
+      "component": "WppRegularButton",
+      "prop": "formNoValidate",
+      "note": "a submit still validates the form first"
+    },
+    {
+      "component": "WppRegularButton",
+      "prop": "formTarget",
+      "note": "the form's own target applies"
+    },
+    {
+      "component": "WppSegmentedControl",
+      "prop": "variant",
+      "note": "set variant (text or icon) on each item; it changed nothing in the kit either"
+    },
+    {
+      "component": "WppStep",
+      "prop": "width",
+      "note": "read by nothing, as in the kit: a horizontal step's width is the stepper's"
+    },
+    {
+      "component": "WppToggle",
+      "prop": "size",
+      "note": "sm and md draw the same 34 x 20 px switch, as in the kit"
+    },
+    {
+      "component": "WppTreeItem",
+      "prop": "text",
+      "note": "not drawn; the title is item.title"
+    },
+    {
+      "component": "WppVideoPlayer",
+      "prop": "locales.languageMenuAriaLabel",
+      "note": "accepted, but not read"
+    }
+  ],
+  "slots": [
+    {
+      "component": "WppChatInput",
+      "kitComponent": "WppChatInput",
+      "from": "select",
+      "to": null,
+      "change": "removed"
+    },
+    {
+      "component": "WppChatNode",
+      "kitComponent": "WppChatNode",
+      "from": "left-icon",
+      "to": null,
+      "change": "removed"
+    },
+    {
+      "component": "WppFullScreenModal",
+      "kitComponent": "WppFullScreenModal",
+      "from": "actions",
+      "to": null,
+      "change": "removed"
+    },
+    {
+      "component": "WppInput",
+      "kitComponent": "WppInput",
+      "from": "icon-end",
+      "to": null,
+      "change": "removed"
+    },
+    {
+      "component": "WppModal",
+      "kitComponent": "WppModal",
+      "from": "actions",
+      "to": null,
+      "change": "removed"
+    },
+    {
+      "component": "WppSideModal",
+      "kitComponent": "WppSideModal",
+      "from": "actions",
+      "to": null,
+      "change": "removed"
+    }
+  ]
+}

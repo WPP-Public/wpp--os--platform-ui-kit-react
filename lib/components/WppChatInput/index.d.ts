@@ -1,0 +1,2 @@
+export { WppChatInput } from './WppChatInput.js';
+export type { ChatInputLocaleInterface, ChatInputAriaProps, ActionsMenuToggleEventDetail, ChatInputAction, ChatInputActionItemClickEventDetail, ChatInputAttributes, ChatInputFileUploadLocales, SendEventDetail, FileUploadConfig, ChatInputSize, MessageChangeEventDetail, ChatInputModelConfigOption, ChatInputModelOptionsKind, ChatInputModel, ChatInputDefaultModel, ChatInputSelectableModel, ChatInputSelectedModel, ChatInputModelOptionsEventDetail, ChatInputMicEventDetail, WppChatInputCustomEvent } from './types.js';
